@@ -1,0 +1,1186 @@
+{
+  "backend-development-services": {
+    "existing": false,
+    "title": "Backend & API Development Services (Node.js and PHP)",
+    "group": "backend",
+    "deliverable": "A backend architecture brief, prioritized build backlog and validated handoff across services and integrations.",
+    "example": "A web application needs an API and a separate background process. Agree on responsibility for each runtime and review the boundary before assigning work.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with interface or data contracts, representative fixtures and a technical reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A backend architecture brief, prioritized build backlog and validated handoff across services and integrations.",
+    "workflow": [
+      {
+        "title": "Scope and API architecture",
+        "description": "Start with interface or data contracts, representative fixtures and a technical reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Engagement and team models",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Security, scalability and delivery process",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A backend architecture brief, prioritized build backlog and validated handoff across services and integrations."
+      }
+    ],
+    "start": "Bring interface or data contracts, representative fixtures and a technical reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A backend architecture brief, prioritized build backlog and validated handoff across services and integrations."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide interface or data contracts, representative fixtures and a technical reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/backend-development-services.jpg",
+    "alt": "An informal walk-through in the working space during Node.js API Development"
+  },
+  "nodejs-api-development": {
+    "existing": true,
+    "title": "Custom API Development Services",
+    "group": "backend",
+    "deliverable": "An endpoint specification, implementation changes, integration tests and a release handoff with rollback considerations.",
+    "example": "A shipment-status endpoint must keep an older integration working. Define the existing response contract, add a fixture for the current client, and have the product owner approve any new fields before release.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with interface or data contracts, representative fixtures and a technical reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An endpoint specification, implementation changes, integration tests and a release handoff with rollback considerations.",
+    "workflow": [
+      {
+        "title": "Requirements & Endpoint Design",
+        "description": "Start with interface or data contracts, representative fixtures and a technical reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Build & Integration Delivery",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Testing, Documentation & Handover",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An endpoint specification, implementation changes, integration tests and a release handoff with rollback considerations."
+      }
+    ],
+    "start": "Bring interface or data contracts, representative fixtures and a technical reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An endpoint specification, implementation changes, integration tests and a release handoff with rollback considerations."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide interface or data contracts, representative fixtures and a technical reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/nodejs-api-development.jpg",
+    "alt": "An anonymous workstation between appointments during Node.js API Development"
+  },
+  "microservices-development": {
+    "existing": false,
+    "title": "Microservices Architecture Development",
+    "group": "backend",
+    "deliverable": "A service boundary map, interface contracts and a release plan with failure and rollback checks.",
+    "example": "An inventory service times out while orders are accepted. Agree on the expected degraded behavior and add a safe test case for the handoff.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with interface or data contracts, representative fixtures and a technical reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A service boundary map, interface contracts and a release plan with failure and rollback checks.",
+    "workflow": [
+      {
+        "title": "Service Decoupling and Fault Isolation",
+        "description": "Start with interface or data contracts, representative fixtures and a technical reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Independent Scaling Strategy",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Deployment Simplification",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A service boundary map, interface contracts and a release plan with failure and rollback checks."
+      }
+    ],
+    "start": "Bring interface or data contracts, representative fixtures and a technical reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A service boundary map, interface contracts and a release plan with failure and rollback checks."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide interface or data contracts, representative fixtures and a technical reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/microservices-development.jpg",
+    "alt": "A practical bottleneck being resolved during Operations Manager Virtual Assistant"
+  },
+  "outsourced-python-development-services": {
+    "existing": false,
+    "title": "Outsourced Python Development Services: Tested, Deployable Python Services",
+    "group": "backend",
+    "deliverable": "A scoped Python implementation with tests, dependency notes and an operational handoff.",
+    "example": "A scheduled import receives an unknown field from a partner export. Report the mismatch and preserve the original input for the owner to review.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with interface or data contracts, representative fixtures and a technical reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A scoped Python implementation with tests, dependency notes and an operational handoff.",
+    "workflow": [
+      {
+        "title": "Scope of Python Work (APIs, backend services, automation, data pipelines)",
+        "description": "Start with interface or data contracts, representative fixtures and a technical reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Testing and Code Quality Standards (unit tests, review process, coverage targets)",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Deployment Documentation and Handover (environment setup, runbooks, repo transfer)",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A scoped Python implementation with tests, dependency notes and an operational handoff."
+      }
+    ],
+    "start": "Bring interface or data contracts, representative fixtures and a technical reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A scoped Python implementation with tests, dependency notes and an operational handoff."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide interface or data contracts, representative fixtures and a technical reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-python-development-services.jpg",
+    "alt": "Preparing an item for handoff during CRM Administration"
+  },
+  "outsourced-ruby-on-rails-development": {
+    "existing": false,
+    "title": "Outsourced Ruby on Rails Development Services",
+    "group": "backend",
+    "deliverable": "A Rails work package with migration notes, regression tests and a release checklist.",
+    "example": "A new attribute must be available before old and new application versions overlap. Stage the database change and verify both application versions in review.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with interface or data contracts, representative fixtures and a technical reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A Rails work package with migration notes, regression tests and a release checklist.",
+    "workflow": [
+      {
+        "title": "Scope of Rails Delivery (new builds, legacy upgrades, API-only apps, feature extensions)",
+        "description": "Start with interface or data contracts, representative fixtures and a technical reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Team Setup and Engagement Models (dedicated developers, staff augmentation, project-based)",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Quality, Testing and Handover (code review, test coverage, documentation, deployment support)",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A Rails work package with migration notes, regression tests and a release checklist."
+      }
+    ],
+    "start": "Bring interface or data contracts, representative fixtures and a technical reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A Rails work package with migration notes, regression tests and a release checklist."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide interface or data contracts, representative fixtures and a technical reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-ruby-on-rails-development.jpg",
+    "alt": "Receiving the first work item of a shift during WordPress Engineering Services"
+  },
+  "hire-react-native-developers": {
+    "existing": false,
+    "title": "Hire React Native Developers",
+    "group": "frontend",
+    "deliverable": "A React Native role brief with platform needs, candidate review criteria and the first sprint’s ownership.",
+    "example": "A project needs both shared UI work and iOS release support. Define the two responsibilities before choosing an engagement model.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an approved user journey, supported environments and acceptance tests. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A React Native role brief with platform needs, candidate review criteria and the first sprint’s ownership.",
+    "workflow": [
+      {
+        "title": "Engagement Models",
+        "description": "Start with an approved user journey, supported environments and acceptance tests. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Developer Profiles & Seniority",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Onboarding & Team Management",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A React Native role brief with platform needs, candidate review criteria and the first sprint’s ownership."
+      }
+    ],
+    "start": "Bring an approved user journey, supported environments and acceptance tests. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A React Native role brief with platform needs, candidate review criteria and the first sprint’s ownership."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved user journey, supported environments and acceptance tests. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/hire-react-native-developers.jpg",
+    "alt": "Receiving the first work item of a shift during Project Coordination"
+  },
+  "mern-stack-development-services": {
+    "existing": false,
+    "title": "MERN Stack Development Services",
+    "group": "frontend",
+    "deliverable": "A MERN delivery plan linking UI states, API contracts, database work and acceptance fixtures.",
+    "example": "An edit form can accept values the API currently rejects. Align validation with the data owner and add the same case to both test layers.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an approved user journey, supported environments and acceptance tests. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A MERN delivery plan linking UI states, API contracts, database work and acceptance fixtures.",
+    "workflow": [
+      {
+        "title": "MongoDB, Express.js, React & Node.js Application Build",
+        "description": "Start with an approved user journey, supported environments and acceptance tests. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "React Front-End and Node.js API Delivery",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Dedicated MERN Developer Staffing and Team Augmentation",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A MERN delivery plan linking UI states, API contracts, database work and acceptance fixtures."
+      }
+    ],
+    "start": "Bring an approved user journey, supported environments and acceptance tests. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A MERN delivery plan linking UI states, API contracts, database work and acceptance fixtures."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved user journey, supported environments and acceptance tests. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/mern-stack-development-services.jpg",
+    "alt": "Sorting completed and outstanding work during Executive Assistant Virtual Assistant"
+  },
+  "php-api-development": {
+    "existing": false,
+    "title": "PHP API Development and Third-Party Integration",
+    "group": "backend",
+    "deliverable": "A PHP endpoint worklist with request and response examples, compatibility checks and deployment notes.",
+    "example": "An older client expects a field omitted by a new endpoint version. Record which response must remain stable and cover both versions in tests.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with interface or data contracts, representative fixtures and a technical reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A PHP endpoint worklist with request and response examples, compatibility checks and deployment notes.",
+    "workflow": [
+      {
+        "title": "Secure API design and build",
+        "description": "Start with interface or data contracts, representative fixtures and a technical reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Integrations with internal and third-party systems",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Reliable data flow between systems",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A PHP endpoint worklist with request and response examples, compatibility checks and deployment notes."
+      }
+    ],
+    "start": "Bring interface or data contracts, representative fixtures and a technical reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A PHP endpoint worklist with request and response examples, compatibility checks and deployment notes."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide interface or data contracts, representative fixtures and a technical reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/php-api-development.jpg",
+    "alt": "A field note or paper worklist being updated during WordPress Engineering Services"
+  },
+  "custom-web-application-development-services": {
+    "existing": false,
+    "title": "Custom Web Application Development Services",
+    "group": "frontend",
+    "deliverable": "A web application backlog, acceptance plan and delivery handoff spanning the UI, API and release workflow.",
+    "example": "A project needs a dashboard before a full data integration is available. Agree on fixture data and define the switch to reviewed production sources.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an approved user journey, supported environments and acceptance tests. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A web application backlog, acceptance plan and delivery handoff spanning the UI, API and release workflow.",
+    "workflow": [
+      {
+        "title": "Next.js and React Web Application Development",
+        "description": "Start with an approved user journey, supported environments and acceptance tests. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Node.js API and Back-End Development",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "QA Automation and DevOps Support for Web Apps",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A web application backlog, acceptance plan and delivery handoff spanning the UI, API and release workflow."
+      }
+    ],
+    "start": "Bring an approved user journey, supported environments and acceptance tests. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A web application backlog, acceptance plan and delivery handoff spanning the UI, API and release workflow."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved user journey, supported environments and acceptance tests. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/custom-web-application-development-services.jpg",
+    "alt": "Preparing the next day’s materials during React Application Development"
+  },
+  "offshore-development-service": {
+    "existing": false,
+    "title": "Offshore Software Development Services",
+    "group": "platform",
+    "deliverable": "A team and delivery scope with ownership by timezone, review cadence and a roadmap for adding capacity.",
+    "example": "A second developer starts while only one reviewer has repository access. Name review ownership and set expectations before assigning parallel work.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an authorized environment, deployment boundaries and an operational owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A team and delivery scope with ownership by timezone, review cadence and a roadmap for adding capacity.",
+    "workflow": [
+      {
+        "title": "Dedicated Offshore Development Teams",
+        "description": "Start with an authorized environment, deployment boundaries and an operational owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Engagement Models and Team Scaling",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Communication, Security and Delivery Management",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A team and delivery scope with ownership by timezone, review cadence and a roadmap for adding capacity."
+      }
+    ],
+    "start": "Bring an authorized environment, deployment boundaries and an operational owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A team and delivery scope with ownership by timezone, review cadence and a roadmap for adding capacity."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an authorized environment, deployment boundaries and an operational owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/offshore-development-service.jpg",
+    "alt": "The person responsible taking a call during Inbox Triage"
+  },
+  "aws-development-services": {
+    "existing": false,
+    "title": "AWS Development Services",
+    "group": "platform",
+    "deliverable": "An AWS implementation and handoff plan covering environments, operational monitors and approval boundaries.",
+    "example": "A staging workload is scheduled to run when nobody is using it. Document the schedule proposal and route it to the cloud owner for approval.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an authorized environment, deployment boundaries and an operational owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An AWS implementation and handoff plan covering environments, operational monitors and approval boundaries.",
+    "workflow": [
+      {
+        "title": "Custom Cloud Application Development",
+        "description": "Start with an authorized environment, deployment boundaries and an operational owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "AWS Migration and Architecture",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "DevOps and Managed Cloud Support",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An AWS implementation and handoff plan covering environments, operational monitors and approval boundaries."
+      }
+    ],
+    "start": "Bring an authorized environment, deployment boundaries and an operational owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An AWS implementation and handoff plan covering environments, operational monitors and approval boundaries."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an authorized environment, deployment boundaries and an operational owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/aws-development-services.jpg",
+    "alt": "Following up on one missing piece during Next.js Development Services"
+  },
+  "react-native-app-development": {
+    "existing": false,
+    "title": "React Native Development Services",
+    "group": "frontend",
+    "deliverable": "A React Native delivery package covering user flows, supported devices, builds and acceptance tests.",
+    "example": "A check-in step must work while the device is offline. Define the expected sync behavior, review the design and test it before release.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an approved user journey, supported environments and acceptance tests. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A React Native delivery package covering user flows, supported devices, builds and acceptance tests.",
+    "workflow": [
+      {
+        "title": "Scope & Discovery",
+        "description": "Start with an approved user journey, supported environments and acceptance tests. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Architecture & Design (HLD/LLD)",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Delivery & QA Process",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A React Native delivery package covering user flows, supported devices, builds and acceptance tests."
+      }
+    ],
+    "start": "Bring an approved user journey, supported environments and acceptance tests. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A React Native delivery package covering user flows, supported devices, builds and acceptance tests."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved user journey, supported environments and acceptance tests. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/react-native-app-development.jpg",
+    "alt": "A colleague explaining one small detail during WordPress Website Builds"
+  },
+  "android-app-development": {
+    "existing": false,
+    "title": "Enterprise Android Application Development Services",
+    "group": "frontend",
+    "deliverable": "An Android work package with device coverage, build notes and a store release handoff.",
+    "example": "A layout works on one test device but clips at a larger system font size. Add that configuration to the regression checklist and review the fix on both device sizes.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an approved user journey, supported environments and acceptance tests. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An Android work package with device coverage, build notes and a store release handoff.",
+    "workflow": [
+      {
+        "title": "Strategic consulting and requirements",
+        "description": "Start with an approved user journey, supported environments and acceptance tests. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Android architecture and build",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Google Play deployment",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An Android work package with device coverage, build notes and a store release handoff."
+      }
+    ],
+    "start": "Bring an approved user journey, supported environments and acceptance tests. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An Android work package with device coverage, build notes and a store release handoff."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved user journey, supported environments and acceptance tests. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/android-app-development.jpg",
+    "alt": "A brief question between two colleagues during Mobile App Development"
+  },
+  "shopify-private-app-development": {
+    "existing": false,
+    "title": "Custom Shopify Private App Development",
+    "group": "frontend",
+    "deliverable": "A Shopify app integration plan with supported API operations, permission review and merchant handoff.",
+    "example": "A merchant wants stock updates without opening access to unrelated order data. Scope only the required capabilities and confirm them with the app owner.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an approved user journey, supported environments and acceptance tests. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A Shopify app integration plan with supported API operations, permission review and merchant handoff.",
+    "workflow": [
+      {
+        "title": "Inventory control apps",
+        "description": "Start with an approved user journey, supported environments and acceptance tests. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Order processing and pricing logic automation",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Data protection and performance",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A Shopify app integration plan with supported API operations, permission review and merchant handoff."
+      }
+    ],
+    "start": "Bring an approved user journey, supported environments and acceptance tests. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A Shopify app integration plan with supported API operations, permission review and merchant handoff."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved user journey, supported environments and acceptance tests. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/shopify-private-app-development.jpg",
+    "alt": "A detail of the actual tools in use during Shopify Development Services"
+  },
+  "progressive-web-app-development-service": {
+    "existing": false,
+    "title": "Progressive Web App (PWA) Development Services",
+    "group": "frontend",
+    "deliverable": "A progressive web app acceptance pack covering caching behavior, install flow and connectivity changes.",
+    "example": "A returning user opens an older cached screen after a release. Verify the supported update experience and document it for support.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an approved user journey, supported environments and acceptance tests. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A progressive web app acceptance pack covering caching behavior, install flow and connectivity changes.",
+    "workflow": [
+      {
+        "title": "Service Worker, Offline Caching and Push Notification Implementation",
+        "description": "Start with an approved user journey, supported environments and acceptance tests. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Next.js and React PWA Builds",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Lighthouse Performance and Installability Audit",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A progressive web app acceptance pack covering caching behavior, install flow and connectivity changes."
+      }
+    ],
+    "start": "Bring an approved user journey, supported environments and acceptance tests. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A progressive web app acceptance pack covering caching behavior, install flow and connectivity changes."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved user journey, supported environments and acceptance tests. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/progressive-web-app-development-service.jpg",
+    "alt": "Finishing the last open item before leaving during Expense Administration"
+  },
+  "cloud-cost-optimization": {
+    "existing": false,
+    "title": "Cloud Cost Optimization & Infrastructure Waste Reduction",
+    "group": "platform",
+    "deliverable": "A cloud cost review with workload references, usage assumptions and approved change candidates.",
+    "example": "A reporting workload peaks at monthly close and stays idle otherwise. Separate recurring from close-period usage before suggesting any capacity change.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an authorized environment, deployment boundaries and an operational owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A cloud cost review with workload references, usage assumptions and approved change candidates.",
+    "workflow": [
+      {
+        "title": "Cloud spend audit",
+        "description": "Start with an authorized environment, deployment boundaries and an operational owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Right-sizing and waste removal",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Capacity planning for heavier usage",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A cloud cost review with workload references, usage assumptions and approved change candidates."
+      }
+    ],
+    "start": "Bring an authorized environment, deployment boundaries and an operational owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A cloud cost review with workload references, usage assumptions and approved change candidates."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an authorized environment, deployment boundaries and an operational owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/cloud-cost-optimization.jpg",
+    "alt": "Following up on one missing piece during Workflow and SOP Management"
+  },
+  "outsourced-java-development": {
+    "existing": false,
+    "title": "Java Application Development and Maintenance Services",
+    "group": "backend",
+    "deliverable": "A Java implementation package with interface tests, compatibility notes and a maintainable handoff.",
+    "example": "A partner job depends on an older timestamp format. Preserve the wire format in a fixture before changing the internal representation.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with interface or data contracts, representative fixtures and a technical reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A Java implementation package with interface tests, compatibility notes and a maintainable handoff.",
+    "workflow": [
+      {
+        "title": "Scope",
+        "description": "Java and Spring application builds, microservices, legacy modernization and long-term maintenance. Start with interface or data contracts, representative fixtures and a technical reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Process",
+        "description": "technical discovery, architecture design, agile delivery, code review, automated testing. Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Engagement",
+        "description": "dedicated Java teams, staff augmentation or support retainers with defined SLAs. Deliver the reviewed work alongside a list of unresolved items and owners. A Java implementation package with interface tests, compatibility notes and a maintainable handoff."
+      }
+    ],
+    "start": "Bring interface or data contracts, representative fixtures and a technical reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A Java implementation package with interface tests, compatibility notes and a maintainable handoff."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide interface or data contracts, representative fixtures and a technical reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-java-development.jpg",
+    "alt": "A check before sending something out during React Application Development"
+  },
+  "outsourced-angular-development-services": {
+    "existing": false,
+    "title": "Angular Web App Development and Support Services",
+    "group": "frontend",
+    "deliverable": "An Angular implementation plan with component boundaries, state transitions and release checks.",
+    "example": "A deep link loses selected filters after reload. Specify the expected URL behavior and cover it with a navigation regression test.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an approved user journey, supported environments and acceptance tests. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An Angular implementation plan with component boundaries, state transitions and release checks.",
+    "workflow": [
+      {
+        "title": "Scope",
+        "description": "Angular SPA builds, component architecture, migrations and ongoing maintenance. Start with an approved user journey, supported environments and acceptance tests. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Process",
+        "description": "discovery, UI/state-management design, sprint delivery, automated testing, release handover. Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Engagement",
+        "description": "dedicated Angular developers or fixed-scope project teams with SLA-backed support. Deliver the reviewed work alongside a list of unresolved items and owners. An Angular implementation plan with component boundaries, state transitions and release checks."
+      }
+    ],
+    "start": "Bring an approved user journey, supported environments and acceptance tests. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An Angular implementation plan with component boundaries, state transitions and release checks."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved user journey, supported environments and acceptance tests. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-angular-development-services.jpg",
+    "alt": "An informal walk-through in the working space during Core Web Vitals Optimization"
+  },
+  "backend-architecture-design": {
+    "existing": false,
+    "title": "Backend Architecture Design Services",
+    "group": "backend",
+    "deliverable": "An architecture decision record set, interface inventory and phased implementation plan.",
+    "example": "A proposal splits one application into three services. Capture expected operating costs and trade-offs so the architecture owner can evaluate the split.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with interface or data contracts, representative fixtures and a technical reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An architecture decision record set, interface inventory and phased implementation plan.",
+    "workflow": [
+      {
+        "title": "Monolithic, Layered and Event-Driven Patterns",
+        "description": "Start with interface or data contracts, representative fixtures and a technical reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Scalability and Load Planning",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Secure Integration Design",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An architecture decision record set, interface inventory and phased implementation plan."
+      }
+    ],
+    "start": "Bring interface or data contracts, representative fixtures and a technical reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An architecture decision record set, interface inventory and phased implementation plan."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide interface or data contracts, representative fixtures and a technical reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/backend-architecture-design.jpg",
+    "alt": "Looking up a reference before making a decision during Database Engineering Services"
+  },
+  "database-optimization": {
+    "existing": false,
+    "title": "Database Performance Tuning Services",
+    "group": "data",
+    "deliverable": "A database performance review with query evidence, proposed changes and safe validation steps.",
+    "example": "A query is fast on recent records but slow on historical data. Compare representative plans and confirm the correction in staging before any production change.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A database performance review with query evidence, proposed changes and safe validation steps.",
+    "workflow": [
+      {
+        "title": "Query and index profiling",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Caching and scaling changes",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Post-tuning latency comparison",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A database performance review with query evidence, proposed changes and safe validation steps."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A database performance review with query evidence, proposed changes and safe validation steps."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/database-optimization.jpg",
+    "alt": "The person responsible taking a call during Routine Operations Task Delegation"
+  },
+  "legacy-php-modernization": {
+    "existing": false,
+    "title": "Legacy PHP Application Modernization and Refactoring",
+    "group": "backend",
+    "deliverable": "A legacy PHP upgrade roadmap with dependency findings, compatibility checks and phased handover.",
+    "example": "A deprecated library is used in only one customer export. Add a fixture for its output and replace it before the supported-runtime upgrade is promoted.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with interface or data contracts, representative fixtures and a technical reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A legacy PHP upgrade roadmap with dependency findings, compatibility checks and phased handover.",
+    "workflow": [
+      {
+        "title": "Legacy code refactoring approach",
+        "description": "Start with interface or data contracts, representative fixtures and a technical reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Replacing outdated components",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Architecture improvements for maintainability",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A legacy PHP upgrade roadmap with dependency findings, compatibility checks and phased handover."
+      }
+    ],
+    "start": "Bring interface or data contracts, representative fixtures and a technical reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A legacy PHP upgrade roadmap with dependency findings, compatibility checks and phased handover."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide interface or data contracts, representative fixtures and a technical reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/legacy-php-modernization.jpg",
+    "alt": "Checking a discrepancy against a second source during Legacy Application Maintenance"
+  },
+  "api-management": {
+    "existing": false,
+    "title": "API Management and Access Control",
+    "group": "backend",
+    "deliverable": "An API catalog and governance handoff covering contract versions, policy ownership and operational monitoring.",
+    "example": "Two clients depend on different versions of the same route. Document both lifecycles and require consumer review before publishing a retirement schedule.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with interface or data contracts, representative fixtures and a technical reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An API catalog and governance handoff covering contract versions, policy ownership and operational monitoring.",
+    "workflow": [
+      {
+        "title": "API Key Management",
+        "description": "Start with interface or data contracts, representative fixtures and a technical reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "OAuth, IP Whitelisting & Rate Limiting",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Monitoring & Performance Control",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An API catalog and governance handoff covering contract versions, policy ownership and operational monitoring."
+      }
+    ],
+    "start": "Bring interface or data contracts, representative fixtures and a technical reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An API catalog and governance handoff covering contract versions, policy ownership and operational monitoring."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide interface or data contracts, representative fixtures and a technical reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/api-management.jpg",
+    "alt": "Preparing an item for handoff during DevOps Support Services"
+  },
+  "batch-and-cdc-data-pipelines": {
+    "existing": false,
+    "title": "Batch & CDC Data Pipeline Development",
+    "group": "data",
+    "deliverable": "A data pipeline runbook with checkpoint ownership, reconciliation and recovery tests.",
+    "example": "A delayed source batch arrives after the reporting cutoff. Preserve its source date and document the repeatable reprocessing path for the data owner.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A data pipeline runbook with checkpoint ownership, reconciliation and recovery tests.",
+    "workflow": [
+      {
+        "title": "Incremental processing and retry controls",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Automated failure alerts and recovery procedures",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Pipeline-level reconciliation and schema-change handling",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A data pipeline runbook with checkpoint ownership, reconciliation and recovery tests."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A data pipeline runbook with checkpoint ownership, reconciliation and recovery tests."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/batch-and-cdc-data-pipelines.jpg",
+    "alt": "A detail of the actual tools in use during Next.js Website Development"
+  },
+  "custom-javascript-development-services": {
+    "existing": false,
+    "title": "Custom JavaScript Development Services",
+    "group": "frontend",
+    "deliverable": "A JavaScript development work package with integration contracts, regression fixtures and maintainership notes.",
+    "example": "A widget receives numbers in text form from a known partner. Agree on accepted input and test invalid data before its first rollout.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an approved user journey, supported environments and acceptance tests. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A JavaScript development work package with integration contracts, regression fixtures and maintainership notes.",
+    "workflow": [
+      {
+        "title": "Front-End JavaScript & TypeScript Engineering",
+        "description": "Start with an approved user journey, supported environments and acceptance tests. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Node.js Back-End & API Development",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Dedicated JavaScript Developer Team Augmentation",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A JavaScript development work package with integration contracts, regression fixtures and maintainership notes."
+      }
+    ],
+    "start": "Bring an approved user journey, supported environments and acceptance tests. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A JavaScript development work package with integration contracts, regression fixtures and maintainership notes."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved user journey, supported environments and acceptance tests. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/custom-javascript-development-services.jpg",
+    "alt": "Sorting completed and outstanding work during DevOps Support Services"
+  },
+  "outsourced-docker-and-kubernetes-containerization-services": {
+    "existing": false,
+    "title": "Docker and Kubernetes Containerization Services",
+    "group": "platform",
+    "deliverable": "A container build and orchestration handoff covering resource assumptions and safe release checks.",
+    "example": "A background process stops cleanly locally but drops tasks during staging shutdown. Verify workload termination behavior and configure the rollout after owner review.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an authorized environment, deployment boundaries and an operational owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A container build and orchestration handoff covering resource assumptions and safe release checks.",
+    "workflow": [
+      {
+        "title": "Scope",
+        "description": "containerizing existing apps, Helm chart authoring, and cluster setup. Start with an authorized environment, deployment boundaries and an operational owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Deliverables",
+        "description": "Dockerfiles, Helm charts, and a cluster deployment verification log. Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Process",
+        "description": "workload assessment, image hardening, staging rollout, and production cutover with rollback plan. Deliver the reviewed work alongside a list of unresolved items and owners. A container build and orchestration handoff covering resource assumptions and safe release checks."
+      }
+    ],
+    "start": "Bring an authorized environment, deployment boundaries and an operational owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A container build and orchestration handoff covering resource assumptions and safe release checks."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an authorized environment, deployment boundaries and an operational owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-docker-and-kubernetes-containerization-services.jpg",
+    "alt": "Preparing the next day’s materials during Research Assistance"
+  },
+  "ai-consulting-services": {
+    "existing": false,
+    "title": "AI Consulting Services",
+    "group": "data",
+    "deliverable": "An AI readiness assessment with candidate workflows, review criteria and a prioritization memo.",
+    "example": "A support team wants automated case suggestions. Compare the source quality, human review load and acceptable errors before recommending a pilot.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An AI readiness assessment with candidate workflows, review criteria and a prioritization memo.",
+    "workflow": [
+      {
+        "title": "Discovery and AI readiness assessment",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Use-case prioritization and roadmap",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Implementation planning and ROI",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An AI readiness assessment with candidate workflows, review criteria and a prioritization memo."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An AI readiness assessment with candidate workflows, review criteria and a prioritization memo."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/ai-consulting-services.jpg",
+    "alt": "The person responsible taking a call during QA Automation Services"
+  },
+  "ai-integration-services": {
+    "existing": false,
+    "title": "AI Integration Services",
+    "group": "data",
+    "deliverable": "An integration brief with tested inputs, evaluation fixtures, human review and a fallback plan.",
+    "example": "A classification feature produces incomplete results when a required field is missing. Route ambiguous cases for manual review and test the fallback before rollout.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An integration brief with tested inputs, evaluation fixtures, human review and a fallback plan.",
+    "workflow": [
+      {
+        "title": "Integrating AI into existing systems and APIs",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Workflow automation use cases",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Testing and ongoing support",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An integration brief with tested inputs, evaluation fixtures, human review and a fallback plan."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An integration brief with tested inputs, evaluation fixtures, human review and a fallback plan."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/ai-integration-services.jpg",
+    "alt": "A brief question between two colleagues during Travel Planning Support"
+  },
+  "business-intelligence-services": {
+    "existing": false,
+    "title": "Business Intelligence Services",
+    "group": "data",
+    "deliverable": "A BI model and dashboard handoff with metric definitions, source lineage and reconciliation checks.",
+    "example": "A revenue term includes refunds in one report and excludes them in another. Present both definitions to the owner and test the agreed version.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A BI model and dashboard handoff with metric definitions, source lineage and reconciliation checks.",
+    "workflow": [
+      {
+        "title": "Data pipelines and warehousing",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Dashboards and reporting",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Analytics and AI-driven insights",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A BI model and dashboard handoff with metric definitions, source lineage and reconciliation checks."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A BI model and dashboard handoff with metric definitions, source lineage and reconciliation checks."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/business-intelligence-services.jpg",
+    "alt": "Preparing an item for handoff during Landing Page Design"
+  },
+  "monitoring-and-logging-setup": {
+    "existing": false,
+    "title": "Monitoring, Logging & Incident Readiness Services",
+    "group": "platform",
+    "deliverable": "An observability map with agreed signals, alert ownership and a response runbook.",
+    "example": "A scheduled job reports success without producing its expected output. Add an output-based signal and test the alert with the on-call owner.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an authorized environment, deployment boundaries and an operational owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An observability map with agreed signals, alert ownership and a response runbook.",
+    "workflow": [
+      {
+        "title": "Monitoring and alerting stack",
+        "description": "Start with an authorized environment, deployment boundaries and an operational owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Centralized logging and error tracking",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Uptime checks and incident runbooks",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An observability map with agreed signals, alert ownership and a response runbook."
+      }
+    ],
+    "start": "Bring an authorized environment, deployment boundaries and an operational owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An observability map with agreed signals, alert ownership and a response runbook."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an authorized environment, deployment boundaries and an operational owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/monitoring-and-logging-setup.jpg",
+    "alt": "An anonymous workstation between appointments during Website Maintenance"
+  },
+  "etl-to-dbt-spark-migration": {
+    "existing": false,
+    "title": "Legacy ETL Migration to dbt & Spark",
+    "group": "data",
+    "deliverable": "A migration map, parity results and cutover checklist for moving transformation workloads.",
+    "example": "A historic transform uses a business calendar unavailable in the target job. Recreate the agreed calendar and compare a representative period before handoff.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A migration map, parity results and cutover checklist for moving transformation workloads.",
+    "workflow": [
+      {
+        "title": "ETL inventory and dependency mapping",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Wave-based migration with Airflow orchestration",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Parity testing, reconciliation, and cutover/fallback procedures",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A migration map, parity results and cutover checklist for moving transformation workloads."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A migration map, parity results and cutover checklist for moving transformation workloads."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/etl-to-dbt-spark-migration.jpg",
+    "alt": "A quiet moment immediately after the task during Legacy Application Maintenance"
+  },
+  "qa-testing-services": {
+    "existing": false,
+    "title": "Web Application QA & Testing Services",
+    "group": "quality",
+    "deliverable": "A test plan with risk-based coverage, results and release blockers for the product owner.",
+    "example": "A checkout change passes its main scenario but fails when the shipping address changes. Document the test fixture and severity before the release decision.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with representative source records, agreed review criteria and the process owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A test plan with risk-based coverage, results and release blockers for the product owner.",
+    "workflow": [
+      {
+        "title": "Automated vs manual test coverage",
+        "description": "Start with representative source records, agreed review criteria and the process owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Performance, security and accessibility testing",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Staging release gating",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A test plan with risk-based coverage, results and release blockers for the product owner."
+      }
+    ],
+    "start": "Bring representative source records, agreed review criteria and the process owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A test plan with risk-based coverage, results and release blockers for the product owner."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide representative source records, agreed review criteria and the process owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/qa-testing-services.jpg",
+    "alt": "One person reviewing a routine correction during QA Automation Services"
+  },
+  "outsourced-accessibility-compliance-testing": {
+    "existing": false,
+    "title": "Outsourced Accessibility Compliance Testing for WCAG 2.1 AA and ADA Readiness",
+    "group": "quality",
+    "deliverable": "An accessibility audit report with reproducible user journeys, remediation notes and retest evidence.",
+    "example": "A keyboard user cannot reach an error message after submitting a form. Capture the expected focus path and verify it after the team’s correction.",
+    "owner": "Your engineering owner approves access, architecture, deployment and security changes. Implementation and testing use approved systems, data and environments.",
+    "intro": "Start with representative source records, agreed review criteria and the process owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An accessibility audit report with reproducible user journeys, remediation notes and retest evidence.",
+    "workflow": [
+      {
+        "title": "Audit Scope and Test Methods (manual and automated checks mapped to WCAG success criteria)",
+        "description": "Start with representative source records, agreed review criteria and the process owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Issue Reporting and Remediation Guidance (severity ratings, affected components, fix recommendations for the front-end team)",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Retesting and Ongoing Regression Coverage (re-verification after fixes and checks built into QA automation and release pipelines)",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An accessibility audit report with reproducible user journeys, remediation notes and retest evidence."
+      }
+    ],
+    "start": "Bring representative source records, agreed review criteria and the process owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An accessibility audit report with reproducible user journeys, remediation notes and retest evidence."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide representative source records, agreed review criteria and the process owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-accessibility-compliance-testing.jpg",
+    "alt": "A brief question between two colleagues during Website Accessibility Remediation"
+  }
+}
