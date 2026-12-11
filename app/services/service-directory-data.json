@@ -1,0 +1,232 @@
+[
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/ai-consulting-services",
+        "title": "AI Consulting Services",
+        "image": "/service-catalog/ai-consulting-services.jpg"
+      },
+      {
+        "path": "/services/api-management",
+        "title": "API Management and Access Control",
+        "image": "/service-photography/api-management.webp"
+      },
+      {
+        "path": "/services/business-intelligence-services",
+        "title": "Business Intelligence Services",
+        "image": "/service-photography/business-intelligence-services.webp"
+      },
+      {
+        "path": "/services/database-engineering",
+        "title": "Database Engineering",
+        "image": "/refresh-20261112/7888818.webp"
+      },
+      {
+        "path": "/services/database-optimization",
+        "title": "Database Performance Tuning Services",
+        "image": "/service-catalog/database-optimization.jpg"
+      },
+      {
+        "path": "/services/devops-support",
+        "title": "DevOps Support",
+        "image": "/refresh-20261112/12903182.webp"
+      },
+      {
+        "path": "/services/outsourced-docker-and-kubernetes-containerization-services",
+        "title": "Docker and Kubernetes Containerization Services",
+        "image": "/service-catalog/outsourced-docker-and-kubernetes-containerization-services.jpg"
+      },
+      {
+        "path": "/services/etl-to-dbt-spark-migration",
+        "title": "Legacy ETL Migration to dbt & Spark",
+        "image": "/service-photography/etl-to-dbt-spark-migration.webp"
+      },
+      {
+        "path": "/services/monitoring-and-logging-setup",
+        "title": "Monitoring, Logging & Incident Readiness Services",
+        "image": "/service-catalog/monitoring-and-logging-setup.jpg"
+      },
+      {
+        "path": "/services/wordpress-engineering",
+        "title": "WordPress Engineering",
+        "image": "/refresh-20261112/8872202.webp"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/ai-integration-services",
+        "title": "AI Integration Services",
+        "image": "/service-catalog/ai-integration-services.jpg"
+      },
+      {
+        "path": "/services/outsourced-angular-development-services",
+        "title": "Angular Web App Development and Support Services",
+        "image": "/service-catalog/outsourced-angular-development-services.jpg"
+      },
+      {
+        "path": "/services/aws-development-services",
+        "title": "AWS Development Services",
+        "image": "/service-catalog/aws-development-services.jpg"
+      },
+      {
+        "path": "/services/backend-development-services",
+        "title": "Backend & API Development Services (Node.js and PHP)",
+        "image": "/service-photography/backend-development-services.webp"
+      },
+      {
+        "path": "/services/backend-architecture-design",
+        "title": "Backend Architecture Design Services",
+        "image": "/service-photography/backend-architecture-design.webp"
+      },
+      {
+        "path": "/services/cloud-cost-optimization",
+        "title": "Cloud Cost Optimization & Infrastructure Waste Reduction",
+        "image": "/service-catalog/cloud-cost-optimization.jpg"
+      },
+      {
+        "path": "/services/custom-javascript-development-services",
+        "title": "Custom JavaScript Development Services",
+        "image": "/service-catalog/custom-javascript-development-services.jpg"
+      },
+      {
+        "path": "/services/shopify-private-app-development",
+        "title": "Custom Shopify Private App Development",
+        "image": "/service-catalog/shopify-private-app-development.jpg"
+      },
+      {
+        "path": "/services/custom-web-application-development-services",
+        "title": "Custom Web Application Development Services",
+        "image": "/service-photography/custom-web-application-development-services.webp"
+      },
+      {
+        "path": "/services/android-app-development",
+        "title": "Enterprise Android Application Development Services",
+        "image": "/service-photography/android-app-development.webp"
+      },
+      {
+        "path": "/services/outsourced-java-development",
+        "title": "Java Application Development and Maintenance Services",
+        "image": "/service-catalog/outsourced-java-development.jpg"
+      },
+      {
+        "path": "/services/legacy-application-maintenance",
+        "title": "Legacy Application Maintenance",
+        "image": "/refresh-20261112/12899191.webp"
+      },
+      {
+        "path": "/services/legacy-php-modernization",
+        "title": "Legacy PHP Application Modernization and Refactoring",
+        "image": "/service-catalog/legacy-php-modernization.jpg"
+      },
+      {
+        "path": "/services/mern-stack-development-services",
+        "title": "MERN Stack Development Services",
+        "image": "/service-catalog/mern-stack-development-services.jpg"
+      },
+      {
+        "path": "/services/microservices-development",
+        "title": "Microservices Architecture Development",
+        "image": "/service-catalog/microservices-development.jpg"
+      },
+      {
+        "path": "/services/mobile-app-development",
+        "title": "Mobile App Development",
+        "image": "/refresh-20261112/16129728.webp"
+      },
+      {
+        "path": "/services/nextjs-development",
+        "title": "Next.js Development",
+        "image": "/service-directory-photos/nextjs-development.webp"
+      },
+      {
+        "path": "/services/nodejs-api-development",
+        "title": "Node.js API Development",
+        "image": "/service-catalog/nodejs-api-development.jpg"
+      },
+      {
+        "path": "/services/offshore-development-service",
+        "title": "Offshore Software Development Services",
+        "image": "/service-catalog/offshore-development-service.jpg"
+      },
+      {
+        "path": "/services/outsourced-python-development-services",
+        "title": "Outsourced Python Development Services: Tested, Deployable Python Services",
+        "image": "/service-catalog/outsourced-python-development-services.jpg"
+      },
+      {
+        "path": "/services/outsourced-ruby-on-rails-development",
+        "title": "Outsourced Ruby on Rails Development Services",
+        "image": "/service-catalog/outsourced-ruby-on-rails-development.jpg"
+      },
+      {
+        "path": "/services/php-api-development",
+        "title": "PHP API Development and Third-Party Integration",
+        "image": "/service-catalog/php-api-development.jpg"
+      },
+      {
+        "path": "/services/progressive-web-app-development-service",
+        "title": "Progressive Web App (PWA) Development Services",
+        "image": "/service-catalog/progressive-web-app-development-service.jpg"
+      },
+      {
+        "path": "/services/qa-automation",
+        "title": "QA Automation",
+        "image": "/refresh-20261112/7693253.webp"
+      },
+      {
+        "path": "/services/react-application-development",
+        "title": "React Application Development",
+        "image": "/service-directory-photos/react-application-development.webp"
+      },
+      {
+        "path": "/services/react-native-app-development",
+        "title": "React Native Development Services",
+        "image": "/service-photography/react-native-app-development.webp"
+      },
+      {
+        "path": "/services/shopify-development",
+        "title": "Shopify Development",
+        "image": "/refresh-20261112/6937819.webp"
+      },
+      {
+        "path": "/services/qa-testing-services",
+        "title": "Web Application QA & Testing Services",
+        "image": "/service-catalog/qa-testing-services.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sales & marketing",
+    "items": [
+      {
+        "path": "/services/batch-and-cdc-data-pipelines",
+        "title": "Batch & CDC Data Pipeline Development",
+        "image": "/service-catalog/batch-and-cdc-data-pipelines.jpg"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/hire-react-native-developers",
+        "title": "Hire React Native Developers",
+        "image": "/service-catalog/hire-react-native-developers.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/outsourced-accessibility-compliance-testing",
+        "title": "Outsourced Accessibility Compliance Testing for WCAG 2.1 AA and ADA Readiness",
+        "image": "/service-catalog/outsourced-accessibility-compliance-testing.jpg"
+      }
+    ]
+  }
+]

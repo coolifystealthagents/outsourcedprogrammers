@@ -40,15 +40,15 @@
       "slug": "nextjs-development",
       "title": "Next.js Development",
       "description": "Extend your Next.js application with tested routes, components, metadata, and responsive interfaces.",
-      "image": "/refresh-20261112/16129728.webp",
-      "alt": "Developer coding at a multi-monitor workstation"
+      "image": "/service-directory-photos/nextjs-development.webp",
+      "alt": "Illustration of nextjs development in a working office"
     },
     {
       "slug": "react-application-development",
       "title": "React Application Development",
       "description": "Build React views and interactions that fit your existing component system, data contracts, and state rules.",
-      "image": "/refresh-20261112/12899191.webp",
-      "alt": "Two developers reviewing software on a laptop"
+      "image": "/service-directory-photos/react-application-development.webp",
+      "alt": "Illustration of react application development in a working office"
     },
     {
       "slug": "nodejs-api-development",
@@ -81,7 +81,7 @@
     {
       "slug": "devops-support",
       "title": "DevOps Support",
-      "description": "Support CI pipelines, observability, and infrastructure changes under your platform team\u2019s approval process.",
+      "description": "Support CI pipelines, observability, and infrastructure changes under your platform team’s approval process.",
       "image": "/refresh-20261112/12903182.webp",
       "alt": "A collaborative team working together on laptops in a modern office setting."
     },
