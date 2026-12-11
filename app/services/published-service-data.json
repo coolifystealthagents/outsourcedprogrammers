@@ -33,8 +33,8 @@
         "answer": "Provide interface or data contracts, representative fixtures and a technical reviewer. Agree on who can resolve missing evidence or approve changes."
       }
     ],
-    "photo": "/service-catalog/backend-development-services.jpg",
-    "alt": "An informal walk-through in the working space during Node.js API Development"
+    "photo": "/service-photography/backend-development-services.webp",
+    "alt": "A developer reviewing server logs and API code across two monitors"
   },
   "nodejs-api-development": {
     "existing": true,
@@ -329,8 +329,8 @@
         "answer": "Provide an approved user journey, supported environments and acceptance tests. Agree on who can resolve missing evidence or approve changes."
       }
     ],
-    "photo": "/service-catalog/custom-web-application-development-services.jpg",
-    "alt": "Preparing the next day’s materials during React Application Development"
+    "photo": "/service-photography/custom-web-application-development-services.webp",
+    "alt": "Checking a web application on a tablet and laptop"
   },
   "offshore-development-service": {
     "existing": false,
@@ -440,8 +440,8 @@
         "answer": "Provide an approved user journey, supported environments and acceptance tests. Agree on who can resolve missing evidence or approve changes."
       }
     ],
-    "photo": "/service-catalog/react-native-app-development.jpg",
-    "alt": "A colleague explaining one small detail during WordPress Website Builds"
+    "photo": "/service-photography/react-native-app-development.webp",
+    "alt": "Comparing a mobile application on two phones"
   },
   "android-app-development": {
     "existing": false,
@@ -477,8 +477,8 @@
         "answer": "Provide an approved user journey, supported environments and acceptance tests. Agree on who can resolve missing evidence or approve changes."
       }
     ],
-    "photo": "/service-catalog/android-app-development.jpg",
-    "alt": "A brief question between two colleagues during Mobile App Development"
+    "photo": "/service-photography/android-app-development.webp",
+    "alt": "Testing a mobile form on an Android device connected to a development laptop"
   },
   "shopify-private-app-development": {
     "existing": false,
@@ -699,8 +699,8 @@
         "answer": "Provide interface or data contracts, representative fixtures and a technical reviewer. Agree on who can resolve missing evidence or approve changes."
       }
     ],
-    "photo": "/service-catalog/backend-architecture-design.jpg",
-    "alt": "Looking up a reference before making a decision during Database Engineering Services"
+    "photo": "/service-photography/backend-architecture-design.webp",
+    "alt": "A developer mapping backend components on a whiteboard"
   },
   "database-optimization": {
     "existing": false,
@@ -810,8 +810,8 @@
         "answer": "Provide interface or data contracts, representative fixtures and a technical reviewer. Agree on who can resolve missing evidence or approve changes."
       }
     ],
-    "photo": "/service-catalog/api-management.jpg",
-    "alt": "Preparing an item for handoff during DevOps Support Services"
+    "photo": "/service-photography/api-management.webp",
+    "alt": "Developers reviewing an API diagram and a request trace"
   },
   "batch-and-cdc-data-pipelines": {
     "existing": false,
@@ -1032,8 +1032,8 @@
         "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
       }
     ],
-    "photo": "/service-catalog/business-intelligence-services.jpg",
-    "alt": "Preparing an item for handoff during Landing Page Design"
+    "photo": "/service-photography/business-intelligence-services.webp",
+    "alt": "Comparing a business intelligence dashboard with a spreadsheet"
   },
   "monitoring-and-logging-setup": {
     "existing": false,
@@ -1106,8 +1106,8 @@
         "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
       }
     ],
-    "photo": "/service-catalog/etl-to-dbt-spark-migration.jpg",
-    "alt": "A quiet moment immediately after the task during Legacy Application Maintenance"
+    "photo": "/service-photography/etl-to-dbt-spark-migration.webp",
+    "alt": "Reviewing a data pipeline diagram alongside a notebook of validation checks"
   },
   "qa-testing-services": {
     "existing": false,
