@@ -1,10 +1,10 @@
 # Humanizer audit — hire-offshore-programmers
 
-Input: `publishing/humanizer/hire-offshore-programmers.before.md` (draft with longer legal and recruitment wording).
+Input: `publishing/humanizer/hire-offshore-programmers.before.md` (the complete pre-edit article from commit a5e4c56).
 Output: `publishing/humanizer/hire-offshore-programmers.md` (final reviewed source, hash bound in the JSON report).
 
-Pass 1 (humanize): split the long legal sentences into one-idea sentences and kept every source link and claim.
-Pass 2 (audit): checked every section for short 2-3 sentence paragraphs, plain words, and no claim that the draft cannot support. Replaced long terms such as "independent contractor" in prose with "contractor" where the IRS link still names the source, and replaced "confidentiality" with "privacy" in the privacy clause.
-Pass 3 (final_fix): fixed the heading order to match the rendered article (Quick read panel becomes "The practical answer", FAQ asset heading and six FAQ questions use H3 headings), and kept the required FAQ asset, internal Next.js service link, IRS, Copyright Office, NIST and GitHub sources.
+Pass 1 (humanize): reviewed the whole article and rewrote two spots with machine-like rhythm. The benefits section no longer opens three paragraphs with "The first gain", "The second gain", and "The third gain"; the sentences now start with the actual point (talent pool, cost control, team size). The risks section dropped the filler transition "The next section shows a simple path" because it described the page instead of the subject. Kept one idea per sentence, short paragraphs, contractions where natural, and grade 3 prose.
+Pass 2 (audit): checked every section against the Humanizer tells. No em dashes, forced triads, staged openers, inflated claims, sales language, or chatbot wrappers remain. Verified the rewritten sentences keep the same claims: wider talent pool, cost control, flexible team size, and lowering risk with a clear plan. All five source URLs and the Next.js service link are unchanged.
+Pass 3 (final_fix): re-read the rendered source order and confirmed every heading matches the article record in `app/data.ts` (Quick read panel heading, readiness check, five sheet outline sections, role brief, FAQ asset heading and six FAQ questions, Sources). Mirrored the new sentences into `app/data.ts`. Checked metrics with `humanizer_gate.metrics`: 1116 words, average sentence length 8.58 words, estimated grade 3.53, 0 sentences over 25 words.
 
-Facts preserved: no prices, statistics, guarantees or invented results were added. The two-day test ticket is explicitly labelled a sample plan. All five source URLs remain unchanged. Reviewed sections match the final Markdown headings in order.
+Facts preserved: no prices, statistics, guarantees, or invented results were added or removed. The two-day test ticket is still labelled as a sample plan. IRS independent-contractor status, Form W-8BEN, Copyright Office Circular 30 work-made-for-hire and copyright assignment, NIST SSDF, GitHub pull request review, and the Next.js service handoff all remain with their original targets.

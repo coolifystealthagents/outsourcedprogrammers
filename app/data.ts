@@ -496,12 +496,12 @@ export const blogDetails: Record<string, BlogDetail> = {
         "id": "benefits-and-risks-of-hiring-offshore-developers",
         "title": "Benefits and Risks of Hiring Offshore Developers",
         "paragraphs": [
-          "The first gain is a wider talent pool. Hiring at home can take months for a niche skill. Offshore hiring can open more choices.",
-          "The second gain is cost control. You can set a budget that fits a small firm. A lower rate only helps when the work is good.",
-          "The third gain is a team that can change size. You can add one helper for a busy month. You can also shrink the team when the work slows.",
+          "A wider talent pool is one gain. Hiring at home can take months for a niche skill. Offshore hiring can open more choices.",
+          "Cost control is another. You can set a budget that fits a small firm. A lower rate only helps when the work is good.",
+          "Your team can grow or shrink with the work. Add one helper for a busy month. Cut back when the work slows.",
           "The risks are real too. Time zones can slow down a quick question. Language gaps can turn a small task into a long loop.",
           "A weak contract can leave code ownership unclear. Loose access can put private data at risk. A cheap team with no review can cost more in rework.",
-          "You can lower these risks with a clear plan. Start small, write the rules down, and check the work. The next section shows a simple path."
+          "You can lower these risks with a clear plan. Start small, write the rules down, and check the work."
         ]
       },
       {
