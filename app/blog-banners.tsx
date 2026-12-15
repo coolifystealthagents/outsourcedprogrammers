@@ -114,7 +114,8 @@ export function BlogBanner({ position }: { position: Position }) {
       <p>{variant.body}</p>
     </div>
     <a
-      className="btn primary"
+      className="btn primary article-banner-cta"
+      data-banner-cta="true"
       href={href}
       onClick={() => {
         record(position, variant.id, 'clicks');

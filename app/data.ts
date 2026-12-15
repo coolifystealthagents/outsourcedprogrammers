@@ -86,7 +86,16 @@ export const services = [
   },
 ] as const;
 
-export const blogPosts: ReadonlyArray<{ slug: string; title: string; excerpt: string; minutes: number; published?: string }> = [];
+export const blogPosts: ReadonlyArray<{ slug: string; title: string; excerpt: string; minutes: number; published?: string; image?: string }> = [
+  {
+    slug: 'hire-offshore-programmers',
+    title: 'Hire offshore programmers: a simple guide for small teams',
+    excerpt: 'Practical guidance for small companies on hiring offshore programmers to scale development efficiently.',
+    minutes: 9,
+    published: '2026-12-15',
+    image: '/thumbnails/december-15/outsourcedprogrammers-hire-offshore-programmers.png',
+  },
+];
 
 export type BlogDetail = {
   takeaways: readonly string[];
@@ -442,6 +451,174 @@ export const blogDetails: Record<string, BlogDetail> = {
         "note": "Practical guidance for clear technical instructions."
       }
     ]
+  },
+  "hire-offshore-programmers": {
+    "takeaways": [
+      "Offshore programmers work from another country as contractors or a partner team.",
+      "Set clear scope, pay terms, and code ownership in writing first.",
+      "Test one small paid ticket before you give wider access.",
+      "Keep review, merge, and release control with your own team."
+    ],
+    "readinessRows": [
+      {
+        "area": "Screening",
+        "ready": "The candidate shows real code and clear notes",
+        "notReady": "A resume full of buzzwords only"
+      },
+      {
+        "area": "Scope",
+        "ready": "One small task has a finish line",
+        "notReady": "A vague plan to build everything"
+      },
+      {
+        "area": "Access",
+        "ready": "Named accounts with limited rights",
+        "notReady": "Shared passwords or full admin keys"
+      },
+      {
+        "area": "Ownership",
+        "ready": "A written deal names who owns the code",
+        "notReady": "A chat promise with no signature"
+      }
+    ],
+    "sections": [
+      {
+        "id": "understanding-offshore-programmer-hiring",
+        "title": "Understanding Offshore Programmer Hiring",
+        "paragraphs": [
+          "Offshore programming means you pay a developer in another country to build or fix software. You can hire one person or a small team. The work still serves your own product plan.",
+          "Offshore hiring is not the same as opening a new office. You agree on a job, a rate, and a finish line. Then the programmer works from their own home or office.",
+          "Most small firms use one of two models. In a staff support model, the programmer joins your daily work. In a project model, you pay for a set result.",
+          "Teams often look at offshore hiring for cost efficiency and access to more skills. You can compare rates and find people with the stack you use. Still, check quality and time zones with the same care."
+        ]
+      },
+      {
+        "id": "benefits-and-risks-of-hiring-offshore-developers",
+        "title": "Benefits and Risks of Hiring Offshore Developers",
+        "paragraphs": [
+          "The first gain is a wider talent pool. Hiring at home can take months for a niche skill. Offshore hiring can open more choices.",
+          "The second gain is cost control. You can set a budget that fits a small firm. A lower rate only helps when the work is good.",
+          "The third gain is a team that can change size. You can add one helper for a busy month. You can also shrink the team when the work slows.",
+          "The risks are real too. Time zones can slow down a quick question. Language gaps can turn a small task into a long loop.",
+          "A weak contract can leave code ownership unclear. Loose access can put private data at risk. A cheap team with no review can cost more in rework.",
+          "You can lower these risks with a clear plan. Start small, write the rules down, and check the work. The next section shows a simple path."
+        ]
+      },
+      {
+        "id": "steps-to-find-and-hire-offshore-programmers",
+        "title": "Steps to Find and Hire Offshore Programmers",
+        "paragraphs": [
+          "A calm search starts with one clear role. Do not write a long wish list. Write the first task and the skill it needs.",
+          "Good hiring looks at how a person thinks. Ask them to explain a bug they fixed. A clear answer matters more than a long list of tools.",
+          "The paid test should look like your real work. You can set a two-day limit for one small ticket. That is a sample plan, not a rule from any firm.",
+          "Check the test like a normal pull request. Read the code, the test notes, and the questions. Pay for the task even if you do not hire them."
+        ],
+        "bullets": [
+          "Step 1: Write a one-page role brief. Name the stack, the first task, and the finish line.",
+          "Step 2: Pick a model and a budget. Choose one contractor or a team, then set a fair range.",
+          "Step 3: Screen with proof of work. Ask for a code sample, a pull request, or a short call.",
+          "Step 4: Run one paid test ticket. Give a small safe task and check the code and notes.",
+          "Step 5: Check references and time zone fit. Ask when they work and how they share news.",
+          "Step 6: Sign a written deal and start small. Set a review rule and a first-month plan."
+        ]
+      },
+      {
+        "id": "legal-and-contractual-considerations",
+        "title": "Legal and Contractual Considerations",
+        "paragraphs": [
+          "Put the deal in writing before work starts. Name the scope, dates, pay, and code ownership. Do not rely on chat messages alone.",
+          "Tax rules depend on the facts of your case. The IRS says a contractor controls the result of the work, not each step. Read the IRS guide on [independent contractor status](https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-defined) and ask a tax advisor.",
+          "For a foreign worker, the IRS says a foreign person can give [Form W-8BEN](https://www.irs.gov/forms-pubs/about-form-w-8ben) to the payer when asked. Keep tax forms with the signed contract. Check local rules in the worker's country too.",
+          "Code ownership needs its own clause. The U.S. Copyright Office says a work made for hire can cover an employee's work. It can also cover some ordered works with a signed deal. An offshore contractor may not fit that rule by default. See [Circular 30](https://www.copyright.gov/circs/circ30.pdf) and add a written copyright assignment.",
+          "Add a privacy clause and a data rule. Name who can see private files and customer data. Keep secrets in a safe tool, not in email or chat."
+        ]
+      },
+      {
+        "id": "tips-for-managing-offshore-development-teams",
+        "title": "Tips for Managing Offshore Development Teams",
+        "paragraphs": [
+          "Use one shared board and one daily note. Ask for three short lines: done, next, and blockers. A short note beats a long meeting.",
+          "Keep each task small and clear. One ticket should have one owner and one reviewer. Set the finish line before work begins.",
+          "Review every change before merge. The GitHub guide on [reviewing changes in pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews) explains how comments and approvals work. Your own team should keep merge and release control.",
+          "Limit access from day one. Give named accounts and only the tools the task needs. The NIST [Secure Software Development Framework](https://csrc.nist.gov/Projects/ssdf) lists practices that help teams reduce software risk.",
+          "Plan a short shared hour each day for questions. That hour can solve what a day of messages cannot. Write down decisions in the shared board.",
+          "When Next.js work grows past a test ticket, use [Next.js development support](https://outsourcedprogrammers.com/services/nextjs-development) for a steady service handoff. Keep the same review and access rules as the team grows.",
+          "At the end of a contract, remove access and collect the docs. Ask the programmer to list open tasks and known risks. A clean handoff protects the next hire too."
+        ]
+      }
+    ],
+    "roleBrief": [
+      {
+        "label": "First task",
+        "text": "One small ticket with a clear finish line and one reviewer."
+      },
+      {
+        "label": "Review rule",
+        "text": "Your team reviews each pull request and approves each release."
+      },
+      {
+        "label": "Access",
+        "text": "Named accounts with only the tools and data the task needs."
+      },
+      {
+        "label": "Ownership",
+        "text": "A signed contract with a copyright assignment and privacy terms."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can offshore programmers work in my time zone?",
+        "answer": "Some can, and some cannot. Ask when they work and pick a shared overlap hour. Write that hour into the deal."
+      },
+      {
+        "question": "How do I check their code quality?",
+        "answer": "Give one paid test ticket. Read the code, tests, and notes before you give more work."
+      },
+      {
+        "question": "Is offshore hiring always cheaper?",
+        "answer": "No. A low rate can hide rework and delay. Compare the full cost of a finished task."
+      },
+      {
+        "question": "Who owns the code they write?",
+        "answer": "It depends on the contract. Add a written copyright assignment so your firm owns the work."
+      },
+      {
+        "question": "What if a deadline slips?",
+        "answer": "Ask what blocked the task and fix the cause. A late small task is a warning you can act on early."
+      },
+      {
+        "question": "Can I start with one short project?",
+        "answer": "Yes. One small project is a safe first step. Expand only after the work and notes pass review."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Internal Revenue Service: Independent contractor defined",
+        "url": "https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-defined",
+        "note": "Explains who counts as an independent contractor."
+      },
+      {
+        "name": "Internal Revenue Service: About Form W-8BEN",
+        "url": "https://www.irs.gov/forms-pubs/about-form-w-8ben",
+        "note": "Explains the form a foreign person gives to a payer when asked."
+      },
+      {
+        "name": "U.S. Copyright Office: Circular 30, Works Made for Hire",
+        "url": "https://www.copyright.gov/circs/circ30.pdf",
+        "note": "Explains work made for hire rules."
+      },
+      {
+        "name": "NIST: Secure Software Development Framework",
+        "url": "https://csrc.nist.gov/Projects/ssdf",
+        "note": "Lists practices that reduce software risk."
+      },
+      {
+        "name": "GitHub Docs: Reviewing changes in pull requests",
+        "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews",
+        "note": "Explains how review comments and approvals work."
+      }
+    ],
+    "heroImage": "/thumbnails/december-15/outsourcedprogrammers-hire-offshore-programmers.png"
   }
 };
 

@@ -1,0 +1,36 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/hire-offshore-programmers.before.md",
+  "before_sha256": "93d54f263721d88b0e087af1a15d85edbf7d5c965ca6dddacbdf464bbf283137",
+  "audit_path": "publishing/humanizer/hire-offshore-programmers.audit.md",
+  "final_sha256": "f175a1a80fd621dd7e23f040985ff11024f00b3ea8e2c83c5d140b22347953c0",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Hire offshore programmers: a simple guide for small teams",
+    "The practical answer",
+    "Is the handoff ready?",
+    "Understanding Offshore Programmer Hiring",
+    "Benefits and Risks of Hiring Offshore Developers",
+    "Steps to Find and Hire Offshore Programmers",
+    "Legal and Contractual Considerations",
+    "Tips for Managing Offshore Development Teams",
+    "Put the operating agreement in writing.",
+    "Frequently asked questions",
+    "FAQ: Common concerns when hiring offshore developers",
+    "Can offshore programmers work in my time zone?",
+    "How do I check their code quality?",
+    "Is offshore hiring always cheaper?",
+    "Who owns the code they write?",
+    "What if a deadline slips?",
+    "Can I start with one short project?",
+    "Sources"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

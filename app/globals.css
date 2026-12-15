@@ -101,3 +101,28 @@ body{overflow-x:clip}
 .article-content-v3 th,.article-content-v3 td{border:1px solid var(--v3-line);padding:10px 12px;text-align:left;vertical-align:top}
 .article-content-v3 figure img,.article-content-v3>section img{max-width:100%;height:auto}
 @media(max-width:620px){.article-content-v3 table{min-width:560px}}
+
+/* Owner article review v2: compact split hero, full-height sticky sidebar button, banner buttons, mobile ToC */
+.article-opening-v3{grid-template-columns:minmax(0,1.15fr) minmax(360px,.85fr);gap:58px;align-items:center}
+.article-hero-media{margin-left:auto;min-width:0}
+.article-hero-media img,.article-hero-thumb{display:block;width:100%;max-width:520px;height:auto;border-radius:18px}
+.editorial-layout-v3{grid-template-columns:minmax(0,720px) minmax(250px,320px);gap:80px;align-items:start}
+.article-sidebar{position:sticky;top:98px;height:calc(100vh - 110px);max-height:none;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;border-left:1px solid var(--v3-line);padding-left:24px}
+.article-sidebar-scroll{max-height:none;overflow:visible}
+.article-sidebar .sidebar-support a{text-decoration:none}
+.article-sidebar .sidebar-support a.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;width:100%;padding:12px 16px;margin-top:12px;border:2px solid var(--v3-green);background:var(--v3-green);color:#111;font-weight:800;text-decoration:none;border-radius:999px}
+.article-content-v3 [data-banner-cta]{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 18px;font-weight:800;text-decoration:none}
+.article-content-v3 .article-banner a{text-decoration:none}
+@media(max-width:820px){
+.article-opening-v3{grid-template-columns:1fr;gap:30px}
+.article-hero-media{margin-left:0}
+.article-hero-media img,.article-hero-thumb{max-width:100%}
+.editorial-layout-v3{display:block}
+.article-sidebar{display:none}
+.mobile-toc{display:block;position:sticky;top:78px;z-index:40;max-height:60vh;overflow:auto;overscroll-behavior:contain;margin:0 0 42px;border:1px solid var(--v3-line);background:#fff}
+.mobile-toc:not([open]) > ol{display:none}
+.mobile-toc[open]{position:relative;top:auto;max-height:none;overflow:visible}
+.mobile-toc summary{padding:16px;font-weight:800;cursor:pointer}
+.mobile-toc ol{margin:0;padding:0 16px 15px;list-style:none}
+.mobile-toc a{display:block;padding:8px 0}
+}
