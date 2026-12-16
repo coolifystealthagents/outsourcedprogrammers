@@ -2,9 +2,9 @@
   "policy": "plain-language-humanizer-2026-12-08",
   "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
   "before_path": "publishing/humanizer/outsourcing-in-software-development.before.md",
-  "before_sha256": "614f335e2efe55a4acf5c4fa7f4d1586f890340e8ad99229f78b6cda435daa1d",
+  "before_sha256": "1c8c4391a62c016fa282cc6e198b2dd28065d3133e0ae43847d90a708acf9d3e",
   "audit_path": "publishing/humanizer/outsourcing-in-software-development.audit.md",
-  "final_sha256": "1c8c4391a62c016fa282cc6e198b2dd28065d3133e0ae43847d90a708acf9d3e",
+  "final_sha256": "94928b309b640b544b8b011d4a606c9ec6ee001e80c26c0f4281abfdce48d1b6",
   "passes": [
     "humanize",
     "audit",

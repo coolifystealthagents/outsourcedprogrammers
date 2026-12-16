@@ -44,6 +44,14 @@ Outsourcing does not mean firing your own team. It adds people or skills you nee
 
 It is also not a magic fix. A weak plan will still fail if you hand it to someone else. Clear goals and good talks matter just as much as the price.
 
+Not every task fits an outside team. Work that needs deep company knowledge may stay with your own staff. Daily product choices often need your full context.
+
+A simple test can help you choose. Can you describe the result in a short note? If yes, the task may be a good fit to outsource.
+
+Think about the work your team does each week. Which tasks need skills you do not have? Which tasks take time away from your main product?
+
+Good handoffs start before the contract is signed. Write down who will review the work. Name the person who can approve a release.
+
 ## Key Benefits: Scalability and Innovation
 
 Two big reasons to outsource are scalability and innovation. Scalability means your team can grow or shrink to fit the work. If a big project starts, you can add people.
@@ -78,6 +86,12 @@ Scalability and innovation do not happen on their own. They need clear goals, re
 
 Costs can also change over time. A rate that looks low today may rise after a scope change. Read the contract to see how price changes are handled.
 
+These benefits grow when you plan for them. Write down the skills you need before you start. Then ask which people will do the work.
+
+A partner can also free your own staff for important work. Your team keeps the customer knowledge and the big choices. The outside team handles tasks that match its skills.
+
+When a project grows, you can add help without a long search. If the work slows, you can reduce the outside team. Your own staff can stay stable through both changes.
+
 ## Common Outsourcing Models
 
 There is no one right way to outsource. The best model depends on your goals, your budget, and how much control you want. Here are the main models.
@@ -103,6 +117,12 @@ A good rule is to match the model to the risk. For a clear, small task, a fixed 
 Write the model into your contract. Name the scope, the rate, the review rule, and the end date. That way both sides know what to expect from day one.
 
 A trial task can show which model fits. Give the team one small paid job first. Then use what you learn to set the longer deal.
+
+For a fixed-price deal, write down what counts as done. List the features and the tests that prove they work. This reduces arguments about the bill.
+
+With time and materials, ask for a short weekly update. It should show hours used and work finished. Then you can spot a budget problem early.
+
+Whichever model you choose, name one main contact. That person should answer your questions and track the work. A single contact stops requests from getting lost.
 
 | Model | How it works | Best for | Watch out for |
 | --- | --- | --- | --- |
@@ -130,6 +150,10 @@ You can also ask for a short call with the people who will do the work. This hel
 
 Ask for references from past clients. A short talk with one past client can tell you a lot. Ask if they would hire the team again.
 
+Ask for a short plan for your first month. It should name the people, the steps, and the first result. A clear plan lets you check progress each week.
+
+Ask who will answer you each day. You should know the name and role of your main contact. That person should have power to solve small problems.
+
 Ask a few questions before you sign. Good partners answer them with clear facts. If the answers are vague, slow down.
 
 - Who will work on my project, and can I meet them?
@@ -150,6 +174,8 @@ Talk about access before work starts. Give people only the access they need.
 
 Remove access when the work ends. Clear rules protect both sides.
 
+Talk about how the partner will share files and code. Ask where the code will live. Use your own repository when you can, so your team keeps control of the work.
+
 Some projects need a partner to fix a problem and then hand the work back. When you plan that service handoff, write down who does what at each step. The handoff should include the code, the notes, and a working test.
 
 Ask the partner to list open tasks and known risks. Make sure your own team can run the project after the partner leaves. A clean handoff protects the next step too.
@@ -163,6 +189,8 @@ Tax rules depend on the facts of your case. The IRS explains who counts as an [i
 Code ownership needs its own clause. The U.S. Copyright Office explains [works made for hire](https://www.copyright.gov/circs/circ30.pdf) in Circular 30.
 
 Ask a lawyer if your contract needs a copyright assignment.
+
+Keep the contract short and clear. It should say what happens if a task is late. It should also say what happens if a worker leaves.
 
 ## Best Practices for Successful Outsourcing
 
@@ -187,6 +215,12 @@ Keep one shared board and one daily note. Ask for three short lines: done, next,
 Check the code and the results on a regular basis. Ask why choices were made.
 
 Make sure your own team understands the work. This keeps knowledge inside your firm.
+
+Write a short note for each task. Say what done looks like and what proof you need. Attach it to the task in your tracker.
+
+When a problem appears, talk about the cause without blame. Ask what the partner needs to fix it. Agree on a date to check again.
+
+At the end of each month, ask what you should stop doing. Drop steps that add no value. Keep the habits that help the work.
 
 Review every change before merge. The GitHub guide on [reviewing changes in pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews) explains how review and approval work. Your team should hold the merge and release keys.
 
