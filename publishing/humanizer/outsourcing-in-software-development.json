@@ -1,0 +1,36 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/outsourcing-in-software-development.before.md",
+  "before_sha256": "affec8e65109d559166509aa966f5b67d8744d27d630a088ac8e6940efa0ce38",
+  "audit_path": "publishing/humanizer/outsourcing-in-software-development.audit.md",
+  "final_sha256": "614f335e2efe55a4acf5c4fa7f4d1586f890340e8ad99229f78b6cda435daa1d",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Outsourcing in software development",
+    "The practical answer",
+    "Is the handoff ready?",
+    "Overview of Software Development Outsourcing",
+    "Key Benefits: Scalability and Innovation",
+    "Common Outsourcing Models",
+    "Choosing the Right Outsourcing Partner",
+    "Best Practices for Successful Outsourcing",
+    "Put the outsourcing plan in writing.",
+    "Frequently asked questions",
+    "FAQ: Common questions about outsourcing in software development",
+    "What is outsourcing in software development?",
+    "What are the main outsourcing benefits?",
+    "How do I choose an outsourcing partner?",
+    "How do you keep control of an outsourced project?",
+    "Is outsourcing always cheaper?",
+    "Can we start with one small project?",
+    "Sources"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
