@@ -126,3 +126,11 @@ body{overflow-x:clip}
 .mobile-toc ol{margin:0;padding:0 16px 15px;list-style:none}
 .mobile-toc a{display:block;padding:8px 0}
 }
+
+/* Leave the description available to screen readers. */
+html:root:has(link[rel="canonical"]:is([href$="outsourcedprogrammers.com/"],[href$="outsourcedprogrammers.com"])) body main figure.rf-hero-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="outsourcedprogrammers.com/blog"]) body main figure.lx-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="outsourcedprogrammers.com/research"]) body main figure.lx-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="outsourcedprogrammers.com/services"]) body main figure.rf-hero-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)){position:absolute!important;inset:auto!important;width:1px!important;height:1px!important;min-height:0!important;min-width:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;box-shadow:none!important;pointer-events:none!important}
+html:root:has(link[rel="canonical"]:is([href$="outsourcedprogrammers.com/"],[href$="outsourcedprogrammers.com"])) body main figure.rf-hero-photo,
+html:root:has(link[rel="canonical"][href$="outsourcedprogrammers.com/services"]) body main figure.rf-hero-photo{border-bottom:0!important;padding-bottom:0!important}
