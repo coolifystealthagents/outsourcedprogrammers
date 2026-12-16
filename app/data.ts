@@ -529,7 +529,7 @@ export const blogDetails: Record<string, BlogDetail> = {
           "Put the deal in writing before work starts. Name the scope, dates, pay, and code ownership. Do not rely on chat messages alone.",
           "Tax rules depend on the facts of your case. The IRS says a contractor controls the result of the work, not each step. Read the IRS guide on [independent contractor status](https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-defined) and ask a tax advisor.",
           "For a foreign worker, the IRS says a foreign person can give [Form W-8BEN](https://www.irs.gov/forms-pubs/about-form-w-8ben) to the payer when asked. Keep tax forms with the signed contract. Check local rules in the worker's country too.",
-          "Code ownership needs its own clause. The U.S. Copyright Office says a work made for hire can cover an employee's work. It can also cover some ordered works with a signed deal.",
+          "Code ownership needs its own clause. The US Copyright Office says a work made for hire can cover an employee's work. It can also cover some ordered works with a signed deal.",
           "An offshore contractor may not fit that rule by default. See [Circular 30](https://www.copyright.gov/circs/circ30.pdf) and add a written copyright assignment.",
           "Add a privacy clause and a data rule. Name who can see private files and customer data. Keep secrets in a safe tool, not in email or chat."
         ]

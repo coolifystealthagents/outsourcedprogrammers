@@ -4,7 +4,7 @@
   "before_path": "publishing/humanizer/hire-offshore-programmers.before.md",
   "before_sha256": "7fcfd91981824d8e5edce3e89a1b32383d05ee5ebf9b1c5101e2919261e604e9",
   "audit_path": "publishing/humanizer/hire-offshore-programmers.audit.md",
-  "final_sha256": "8b4debd56e96e54cc564a2e2a6bcfb575bf9ff97b78f6d012427bbab65f9f95b",
+  "final_sha256": "897b746e8d73990cd777396828153b34ce307552da3921cc3c8d203429ae4242",
   "passes": [
     "humanize",
     "audit",
