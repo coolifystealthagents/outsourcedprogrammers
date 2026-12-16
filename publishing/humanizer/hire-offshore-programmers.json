@@ -2,9 +2,9 @@
   "policy": "plain-language-humanizer-2026-12-08",
   "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
   "before_path": "publishing/humanizer/hire-offshore-programmers.before.md",
-  "before_sha256": "f175a1a80fd621dd7e23f040985ff11024f00b3ea8e2c83c5d140b22347953c0",
+  "before_sha256": "7fcfd91981824d8e5edce3e89a1b32383d05ee5ebf9b1c5101e2919261e604e9",
   "audit_path": "publishing/humanizer/hire-offshore-programmers.audit.md",
-  "final_sha256": "7fcfd91981824d8e5edce3e89a1b32383d05ee5ebf9b1c5101e2919261e604e9",
+  "final_sha256": "8b4debd56e96e54cc564a2e2a6bcfb575bf9ff97b78f6d012427bbab65f9f95b",
   "passes": [
     "humanize",
     "audit",

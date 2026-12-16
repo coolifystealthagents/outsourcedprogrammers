@@ -65,7 +65,9 @@ Tax rules depend on the facts of your case. The IRS says a contractor controls t
 
 For a foreign worker, the IRS says a foreign person can give [Form W-8BEN](https://www.irs.gov/forms-pubs/about-form-w-8ben) to the payer when asked. Keep tax forms with the signed contract. Check local rules in the worker's country too.
 
-Code ownership needs its own clause. The U.S. Copyright Office says a work made for hire can cover an employee's work. It can also cover some ordered works with a signed deal. An offshore contractor may not fit that rule by default. See [Circular 30](https://www.copyright.gov/circs/circ30.pdf) and add a written copyright assignment.
+Code ownership needs its own clause. The U.S. Copyright Office says a work made for hire can cover an employee's work. It can also cover some ordered works with a signed deal.
+
+An offshore contractor may not fit that rule by default. See [Circular 30](https://www.copyright.gov/circs/circ30.pdf) and add a written copyright assignment.
 
 Add a privacy clause and a data rule. Name who can see private files and customer data. Keep secrets in a safe tool, not in email or chat.
 
