@@ -1,0 +1,248 @@
+{
+  "ai-consulting-services": {
+    "scenario": "A prototype does well on familiar requests but struggles with a distinct category of input.",
+    "evidence": "Representative evaluation set, reviewed limitations, and acceptance criteria",
+    "check": "Decide the initial scope and review requirement from the sample results",
+    "owner": "Product and evaluation owner"
+  },
+  "ai-integration-services": {
+    "scenario": "A downstream application receives an answer that lacks a required structured field.",
+    "evidence": "Input case, expected response shape, and fallback behavior",
+    "check": "Verify the fallback before integrating the model with the live workflow",
+    "owner": "Integration owner"
+  },
+  "android-app-development": {
+    "scenario": "A feature loses its pending state when the device rotates.",
+    "evidence": "App build, Android version, and expected restored state",
+    "check": "Validate the interaction on the required device configurations",
+    "owner": "Android release owner"
+  },
+  "api-management": {
+    "scenario": "A consumer continues using an endpoint after a replacement version is ready.",
+    "evidence": "Client integration list, version policy, and migration status",
+    "check": "Confirm the transition window and compatibility checks",
+    "owner": "API platform owner"
+  },
+  "aws-development-services": {
+    "scenario": "A scheduled workload behaves differently in the production-like environment.",
+    "evidence": "Deployment reference, configuration differences, and expected output",
+    "check": "Verify repeatable deployment and the documented recovery path",
+    "owner": "Cloud application owner"
+  },
+  "backend-architecture-design": {
+    "scenario": "A proposed service boundary moves writes away from the component that owns related transactions.",
+    "evidence": "Current data ownership, proposed boundaries, and failure scenario",
+    "check": "Confirm where the transaction is coordinated and who resolves partial failure",
+    "owner": "Architecture owner"
+  },
+  "backend-development-services": {
+    "scenario": "A job is retried after its first attempt completed only part of the work.",
+    "evidence": "Request identifier, retry record, and expected final state",
+    "check": "Verify that retry behavior produces one consistent result",
+    "owner": "Backend maintainer"
+  },
+  "batch-and-cdc-data-pipelines": {
+    "scenario": "A late source update arrives after batch processing has already started.",
+    "evidence": "Source event time, pipeline checkpoint, and expected output window",
+    "check": "Confirm reconciliation across the batch and change streams",
+    "owner": "Data pipeline owner"
+  },
+  "business-intelligence-services": {
+    "scenario": "A dashboard comparison combines measures with different date windows.",
+    "evidence": "Source cutoffs, measure definitions, and affected chart",
+    "check": "Resolve the reporting grain before comparing the totals",
+    "owner": "BI owner"
+  },
+  "cloud-cost-optimization": {
+    "scenario": "A proposed resource size lowers steady-state cost but may affect peak load.",
+    "evidence": "Representative utilization, expected peak, and rollback trigger",
+    "check": "Validate the change under agreed load before updating production capacity",
+    "owner": "Cloud cost owner"
+  },
+  "custom-javascript-development-services": {
+    "scenario": "A browser interaction behaves differently with keyboard navigation.",
+    "evidence": "Browser version, interaction steps, and keyboard acceptance criteria",
+    "check": "Confirm focus and state behavior alongside pointer interactions",
+    "owner": "Frontend owner"
+  },
+  "custom-web-application-development-services": {
+    "scenario": "A user saves a draft, returns later, and has lost an earlier decision.",
+    "evidence": "Draft record, role permissions, and expected resume behavior",
+    "check": "Verify the complete workflow with a representative user role",
+    "owner": "Product owner"
+  },
+  "database-engineering": {
+    "scenario": "A new table changes how several existing reports join business records.",
+    "evidence": "Schema proposal, sample relationships, and affected queries",
+    "check": "Check data integrity during the staged migration",
+    "owner": "Database owner"
+  },
+  "database-optimization": {
+    "scenario": "A query improves with one narrow filter but slows a wider historical view.",
+    "evidence": "Query plans, representative parameters, and workload baseline",
+    "check": "Compare the trade-off across the agreed production workload",
+    "owner": "Database maintainer"
+  },
+  "devops-support": {
+    "scenario": "A release passes builds but the deployment leaves one job on the previous version.",
+    "evidence": "Release identifiers, job status, and rollback instructions",
+    "check": "Verify version consistency before closing the deployment",
+    "owner": "Release engineer"
+  },
+  "etl-to-dbt-spark-migration": {
+    "scenario": "Old and new transformations round a value differently at a reporting boundary.",
+    "evidence": "Source sample, comparison output, and accepted precision",
+    "check": "Resolve the discrepancy before switching report consumers",
+    "owner": "Migration owner"
+  },
+  "hire-react-native-developers": {
+    "scenario": "A shared feature behaves differently on two mobile platforms.",
+    "evidence": "Platform versions, test fixture, and expected interaction",
+    "check": "Confirm parity where intended and document platform-specific behavior",
+    "owner": "Mobile engineering owner"
+  },
+  "legacy-application-maintenance": {
+    "scenario": "A small dependency update changes behavior in an older browser flow.",
+    "evidence": "Supported environment, affected workflow, and previous behavior",
+    "check": "Test the maintained path before accepting the update",
+    "owner": "Application maintainer"
+  },
+  "legacy-php-modernization": {
+    "scenario": "A replacement handler must preserve values written by the old application.",
+    "evidence": "Legacy fixture, new handler output, and migration plan",
+    "check": "Confirm old and new paths agree before switching traffic",
+    "owner": "PHP application owner"
+  },
+  "mern-stack-development-services": {
+    "scenario": "A submitted form updates the API but the dashboard still shows stale data.",
+    "evidence": "Request result, document ID, and React state transition",
+    "check": "Verify the full write and read path against the acceptance case",
+    "owner": "Application lead"
+  },
+  "microservices-development": {
+    "scenario": "An event is delivered twice after a downstream service restarts.",
+    "evidence": "Event ID, replay conditions, and expected final state",
+    "check": "Confirm repeated delivery does not create duplicate business records",
+    "owner": "Service owner"
+  },
+  "mobile-app-development": {
+    "scenario": "The application loses connectivity halfway through saving a note.",
+    "evidence": "Platform, connectivity state, and expected retry experience",
+    "check": "Verify that the user can recover without losing edits",
+    "owner": "Mobile product owner"
+  },
+  "monitoring-and-logging-setup": {
+    "scenario": "An alert fires during a planned rollout with no user impact.",
+    "evidence": "Signal time, rollout window, and observed behavior",
+    "check": "Check which conditions should page the on-call owner",
+    "owner": "Observability lead"
+  },
+  "nextjs-development": {
+    "scenario": "A public page updates while an earlier render remains cached at an edge.",
+    "evidence": "Route, deployed content version, and cache timing",
+    "check": "Verify freshness and canonical behavior in the release preview",
+    "owner": "Next.js release owner"
+  },
+  "nodejs-api-development": {
+    "scenario": "A repeat request arrives while the first request is completing.",
+    "evidence": "Request identity, response contract, and final record",
+    "check": "Verify repeated calls produce the documented outcome",
+    "owner": "API maintainer"
+  },
+  "offshore-development-service": {
+    "scenario": "A ticket changes scope after the sprint begins and another team depends on it.",
+    "evidence": "Updated specification, affected dependency, and acceptance example",
+    "check": "Approve the revised deliverable and responsibility for the dependent work",
+    "owner": "Engineering sponsor"
+  },
+  "outsourced-accessibility-compliance-testing": {
+    "scenario": "A dialog can be opened with the keyboard but the next focus lands behind it.",
+    "evidence": "Page, keyboard steps, and observed focus sequence",
+    "check": "Confirm the accessible interaction in a retest before closing the finding",
+    "owner": "Accessibility owner"
+  },
+  "outsourced-angular-development-services": {
+    "scenario": "A route guard allows a page to render before a user’s role is available.",
+    "evidence": "Role fixture, route state, and approved navigation behavior",
+    "check": "Validate the loading and unauthorized experiences",
+    "owner": "Angular maintainer"
+  },
+  "outsourced-docker-and-kubernetes-containerization-services": {
+    "scenario": "A container finishes starting before its dependency is ready.",
+    "evidence": "Image version, readiness observation, and rollout policy",
+    "check": "Confirm health checks reflect when service requests can be accepted",
+    "owner": "Platform owner"
+  },
+  "outsourced-java-development": {
+    "scenario": "A worker batches several records before encountering a validation failure.",
+    "evidence": "Representative input, transaction behavior, and retry expectation",
+    "check": "Verify what persists and what the retry processes",
+    "owner": "Java maintainer"
+  },
+  "outsourced-python-development-services": {
+    "scenario": "An import script encounters a blank field in a data provider’s export.",
+    "evidence": "Sample row, validation rule, and error-report result",
+    "check": "Confirm supported records continue and invalid rows remain reviewable",
+    "owner": "Python service owner"
+  },
+  "outsourced-ruby-on-rails-development": {
+    "scenario": "A migration needs to run while older application instances are still serving users.",
+    "evidence": "Migration version, runtime compatibility, and recovery plan",
+    "check": "Confirm both application versions can use the intermediate schema",
+    "owner": "Rails release owner"
+  },
+  "php-api-development": {
+    "scenario": "An integration receives a differently formatted response when an optional field is missing.",
+    "evidence": "Request fixture, response contract, and client expectation",
+    "check": "Confirm consistent representation for the optional field",
+    "owner": "PHP API owner"
+  },
+  "progressive-web-app-development-service": {
+    "scenario": "A cached screen opens offline while one of its actions needs a network connection.",
+    "evidence": "Device state, cache version, and offline behavior",
+    "check": "Verify the offline message and safe resumption after reconnection",
+    "owner": "Web app owner"
+  },
+  "qa-automation": {
+    "scenario": "A test fails intermittently after an application update.",
+    "evidence": "Test run, environment, and reproducible setup",
+    "check": "Decide whether the observed failure reflects the product or test timing",
+    "owner": "QA automation lead"
+  },
+  "qa-testing-services": {
+    "scenario": "A bug fix passes its original scenario but affects an adjacent checkout path.",
+    "evidence": "Build, reproduction case, and neighboring regression scenario",
+    "check": "Validate both the fix and the affected workflow before sign-off",
+    "owner": "Release QA owner"
+  },
+  "react-application-development": {
+    "scenario": "A user changes a filter before the prior request finishes.",
+    "evidence": "State transition, response order, and expected visible results",
+    "check": "Verify stale requests cannot replace current results",
+    "owner": "React maintainer"
+  },
+  "react-native-app-development": {
+    "scenario": "A background upload stops when the app is suspended.",
+    "evidence": "OS version, progress state, and expected resumed behavior",
+    "check": "Verify state and feedback after the app returns to the foreground",
+    "owner": "React Native release owner"
+  },
+  "shopify-development": {
+    "scenario": "A theme change alters a product option on one template but leaves another untouched.",
+    "evidence": "Theme preview, product variants, and template assignments",
+    "check": "Confirm the selected variant is clear throughout the purchase flow",
+    "owner": "Storefront owner"
+  },
+  "shopify-private-app-development": {
+    "scenario": "A test app receives a repeated inventory update after a network retry.",
+    "evidence": "Test store fixture, event identifier, and expected inventory result",
+    "check": "Verify duplicate handling and review permission scope before activation",
+    "owner": "Shopify app owner"
+  },
+  "wordpress-engineering": {
+    "scenario": "A plugin update changes a block layout on archived posts.",
+    "evidence": "Plugin versions, representative post, and preview screenshots",
+    "check": "Check templates and recovery steps before publishing the update",
+    "owner": "WordPress maintainer"
+  }
+}

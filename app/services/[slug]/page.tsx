@@ -13,7 +13,7 @@ export async function generateMetadata({params}:{params:Promise<{slug:string}>})
 export default async function Page({params}:{params:Promise<{slug:string}>}){const {slug}=await params;
   const brief = serviceBriefs[slug];
   if (brief && !brief.existing) {
-    return <><Header /><main id="main-content"><NewPublishedService service={brief} /></main><Footer /></>;
+    return <><Header /><main id="main-content"><NewPublishedService service={brief} slug={slug} /></main><Footer /></>;
   }
 const v=fleetServices.find(x=>x.slug===slug),b=serviceDetails[slug];if(!v||!b)notFound();const content={slug,audience:[b.audience],problem:b.problem,inputs:b.inputs,work:v.tasks,outputs:b.deliverables,controls:v.controls,boundaries:b.boundaries,scenarios:b.scenarios,workflow:v.launch,faqs:b.faqs.map(([question,answer])=>({question,answer}))};
 const display=data.services.find(x=>x.slug===slug)!;const schema={'@context':'https://schema.org','@type':'Service',name:display.title,description:display.description,url:'https://outsourcedprogrammers.com/services/'+slug,provider:{'@type':'Organization',name:data.brand}};

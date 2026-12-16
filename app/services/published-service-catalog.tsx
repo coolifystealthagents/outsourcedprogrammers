@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { serviceBriefs, type ServiceBrief } from "./published-service-data";
+import serviceReviews from "./service-reviews.json";
 import "./published-service-catalog.css";
 
 const groups: Record<string, string> = {"frontend": "Web and mobile applications", "backend": "Backend services and API engineering", "platform": "Cloud, infrastructure and delivery", "data": "Data platforms and AI", "quality": "Testing and accessibility"};
@@ -40,7 +41,37 @@ export function PublishedServiceDirectory() {
   );
 }
 
-function ServiceWorkflow({ service }: { service: ServiceBrief }) {
+
+type ServiceReview = {
+  scenario: string;
+  evidence: string;
+  check: string;
+  owner: string;
+};
+
+const reviews: Partial<Record<string, ServiceReview>> = serviceReviews;
+
+function ReviewExample({ review }: { review: ServiceReview }) {
+  return (
+    <>
+      <p data-service-review="">{review.scenario}</p>
+      <p><strong>Review packet.</strong> {review.evidence}.</p>
+      <p><strong>Before closing the item.</strong> {review.check}. Record the outcome alongside the source records.</p>
+    </>
+  );
+}
+
+function ReviewQuestion({ review }: { review: ServiceReview }) {
+  return (
+    <details data-service-review-faq="">
+      <summary>Who reviews this exception?</summary>
+      <p><strong>{review.owner}.</strong> Keep the item open with its source references and next action until the owner confirms the outcome.</p>
+    </details>
+  );
+}
+
+function ServiceWorkflow({ service, slug }: { service: ServiceBrief; slug: string }) {
+  const review = reviews[slug];
   return (
     <>
       <nav className="sp-jumps" aria-label="Service section links">
@@ -55,6 +86,7 @@ function ServiceWorkflow({ service }: { service: ServiceBrief }) {
       <section id="mapped-example" className="sp-band sp-example" aria-labelledby="mapped-example-title">
         <h2 id="mapped-example-title">A worked example</h2>
         <p>{service.example}</p>
+        {review && <><h3>Review a routine exception</h3><ReviewExample review={review} /></>}
       </section>
       <section id="mapped-handoff" className="sp-band" aria-labelledby="mapped-handoff-title">
         <h2 id="mapped-handoff-title">What comes back to your team</h2>
@@ -66,6 +98,7 @@ function ServiceWorkflow({ service }: { service: ServiceBrief }) {
         {service.questions.map(({ question, answer }) => (
           <details key={question}><summary>{question}</summary><p>{answer}</p></details>
         ))}
+        {review && <ReviewQuestion review={review} />}
       </section>
       <section className="sp-band sp-close" aria-labelledby="mapped-cta-title">
         <h2 id="mapped-cta-title">Scope the first handoff</h2>
@@ -76,7 +109,7 @@ function ServiceWorkflow({ service }: { service: ServiceBrief }) {
   );
 }
 
-export function NewPublishedService({ service }: { service: ServiceBrief }) {
+export function NewPublishedService({ service, slug }: { service: ServiceBrief; slug: string }) {
   return (
     <article className="sp-service" data-service-catalog="programmers">
       <header className="sp-hero">
@@ -88,20 +121,34 @@ export function NewPublishedService({ service }: { service: ServiceBrief }) {
         </div>
         <figure><Image unoptimized src={service.photo} alt={service.alt} width={1000} height={700} priority /></figure>
       </header>
-      <ServiceWorkflow service={service} />
+      <ServiceWorkflow service={service} slug={slug} />
     </article>
   );
 }
 
 export function MappedServiceBrief({ slug }: { slug: string }) {
   const service = serviceBriefs[slug];
-  if (!service || !service.existing) return null;
+  if (!service || !service.existing) {
+    const review = reviews[slug];
+    if (!review) return null;
+    return (
+      <article className="sp-service sp-existing" aria-label="Service review example">
+        <section className="sp-band sp-example">
+          <h2>Review a routine exception</h2>
+          <ReviewExample review={review} />
+        </section>
+        <section className="sp-band sp-faq" aria-label="Exception review question">
+          <ReviewQuestion review={review} />
+        </section>
+      </article>
+    );
+  }
   return (
     <article className="sp-service sp-existing" data-service-catalog="programmers" aria-label="Detailed service brief">
       <header className="sp-brief-heading">
         <div><h2>{service.title}</h2><p>{service.deliverable}</p></div>
       </header>
-      <ServiceWorkflow service={service} />
+      <ServiceWorkflow service={service} slug={slug} />
     </article>
   );
 }
