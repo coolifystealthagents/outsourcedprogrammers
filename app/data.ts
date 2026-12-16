@@ -88,13 +88,13 @@ export const services = [
 
 export const blogPosts: ReadonlyArray<{ slug: string; title: string; excerpt: string; minutes: number; published?: string; image?: string }> = [
   {
-    slug: 'hire-offshore-programmers',
-    title: 'Hire offshore programmers: a simple guide for small teams',
-    excerpt: 'Practical guidance for small companies on hiring offshore programmers to scale development efficiently.',
-    minutes: 9,
-    published: '2026-12-15',
-    image: '/thumbnails/december-15/outsourcedprogrammers-hire-offshore-programmers.png',
-  },
+    "slug": "hire-offshore-programmers",
+    "title": "Hire offshore programmers: a simple guide for small teams",
+    "excerpt": "Practical guidance for small companies on hiring offshore programmers to scale development efficiently.",
+    "minutes": 9,
+    "published": "2026-12-15",
+    "image": "/thumbnails/december-15/outsourcedprogrammers-hire-offshore-programmers.png"
+  }
 ];
 
 export type BlogDetail = {
