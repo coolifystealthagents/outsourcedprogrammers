@@ -2,8 +2,8 @@
 
 Date: 2026-12-17
 
-Input: `publishing/humanizer/hiring-dedicated-developers.before.md` (pre-edit first draft saved from commit 262d2610, sha256 914586e548203dac66a1880097758aab6329e0ee9fd93c6d3cddb33c98895531).
-Output: `publishing/humanizer/hiring-dedicated-developers.md` (final reviewed source, sha256 0a224343d4d9f54ea18d3e5def5842856676a12d7d21a81361cff54f825a4cf4).
+Input: `publishing/humanizer/hiring-dedicated-developers.before.md` (pre-edit article saved from commit 21341138a3e99fa5ae5a0178bb8f6e11a1224492, sha256 0a224343d4d9f54ea18d3e5def5842856676a12d7d21a81361cff54f825a4cf4).
+Output: `publishing/humanizer/hiring-dedicated-developers.md` (final reviewed source, sha256 43b30c5fc2187dedb25ec9741b056850a865500837e9cb78979d889a72417951).
 
 ## Pass 1: humanize
 
@@ -28,8 +28,21 @@ Output: `publishing/humanizer/hiring-dedicated-developers.md` (final reviewed so
 
 ## Metrics
 
-- Words: 1289 prose words.
-- Average sentence words: 9.21.
-- Estimated grade: 2.70.
+- Words: 1309 prose words.
+- Average sentence words: 9.22.
+- Estimated grade: 2.78.
 - Sentences over 25 words: 0.
 - Headings reviewed: 19.
+
+
+## Revision pass, 2026-12-17
+
+Reviewer feedback noted two render issues: the sample interview questions were only in the body and the rendered CTA banners showed unrelated Philippines staffing copy. I saved the pre-edit article as `publishing/humanizer/hiring-dedicated-developers.before.md` (sha256 0a224343d4d9f54ea18d3e5def5842856676a12d7d21a81361cff54f825a4cf4) and reread the whole article through the humanize, audit, and final_fix passes.
+
+- Added one plain two-sentence download step under Sample Interview Questions for Developers: "Download the [sample interview questions for developers](/downloads/sample-interview-questions-for-developers.csv). Print one copy for each coder and write your notes beside each answer." The new file `public/downloads/sample-interview-questions-for-developers.csv` carries the same seven questions, a scoring column, and note fields.
+- Kept all existing questions, scoring guidance, the illustrative team example, the internal Next.js service link, the four source links, FAQ items, role brief, metadata, and facts unchanged. No statistic, price, quote, or personal story was added.
+- Replaced this article's three injected banner variants with role-planning, candidate-task, and first-task CTA copy through the article's own `banners` data. The rendered banners no longer mention Philippines-based teams or Philippines staffing.
+- Confirmed the article's own brief heading ("Put the hiring plan in writing.") and FAQ heading ("FAQ: Common questions about hiring dedicated developers") render instead of the shared offshore fallback headings.
+- Rechecked every section in order. No new Markdown heading was added, so the 19 reviewed sections stay unchanged.
+
+Final metrics for this revision: 1309 prose words, 142 sentences, average sentence length 9.22 words, estimated Flesch-Kincaid grade 2.78, zero sentences over 25 words. `humanizer_gate.review_errors` returned `[]`.

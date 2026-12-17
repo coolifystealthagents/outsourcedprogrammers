@@ -1,0 +1,8 @@
+question_id,question,what_to_look_for,score_1_to_5,notes
+1,Tell me about a bug you fixed. How did you find the cause?,"Starts with logs, reproduces the bug, and names the fix before the blame.",,
+2,How do you decide when code needs a test? Give one real case.,"Points to risk, repeat use, or a past failure.",,
+3,What do you check first in a pull request?,"Mentions purpose, scope, tests, and edge cases.",,
+4,Tell me about a time you disagreed with a plan.,Shows calm reasoning and a clear way to raise the issue.,,
+5,How do you learn a code base you have never seen?,"Names a plan for reading docs, tracing code, and asking focused questions.",,
+6,What do you cut when a deadline is tight?,Explains trade-offs and asks the owner to choose scope.,,
+7,How do you explain a tech choice to a boss?,"Uses plain words, names cost and risk, and gives a clear recommendation.",,

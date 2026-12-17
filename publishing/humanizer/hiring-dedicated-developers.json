@@ -2,9 +2,9 @@
   "policy": "plain-language-humanizer-2026-12-08",
   "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
   "before_path": "publishing/humanizer/hiring-dedicated-developers.before.md",
-  "before_sha256": "914586e548203dac66a1880097758aab6329e0ee9fd93c6d3cddb33c98895531",
+  "before_sha256": "0a224343d4d9f54ea18d3e5def5842856676a12d7d21a81361cff54f825a4cf4",
   "audit_path": "publishing/humanizer/hiring-dedicated-developers.audit.md",
-  "final_sha256": "0a224343d4d9f54ea18d3e5def5842856676a12d7d21a81361cff54f825a4cf4",
+  "final_sha256": "43b30c5fc2187dedb25ec9741b056850a865500837e9cb78979d889a72417951",
   "passes": [
     "humanize",
     "audit",

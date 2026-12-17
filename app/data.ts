@@ -223,7 +223,8 @@ export const blogDetails: Record<string, BlogDetail> = {
         "title": "Sample Interview Questions for Developers",
         "paragraphs": [
           "Use the same questions for each coder. Score each answer from one to five. Write down what the person said, not just how you felt.",
-          "These questions show how a coder thinks and works with others. The answer matters more than a fast reply. A coder who says, \"I check the logs first,\" shows a good habit."
+          "These questions show how a coder thinks and works with others. The answer matters more than a fast reply. A coder who says, \"I check the logs first,\" shows a good habit.",
+          "Download the [sample interview questions for developers](/downloads/sample-interview-questions-for-developers.csv). Print one copy for each coder and write your notes beside each answer."
         ],
         "bullets": [
           "Tell me about a bug you fixed. How did you find the cause?",
@@ -316,6 +317,29 @@ export const blogDetails: Record<string, BlogDetail> = {
         "name": "Outsourced Programmers: Next.js development service",
         "url": "https://outsourcedprogrammers.com/services/nextjs-development",
         "note": "Describes a focused handoff for web teams."
+      }
+    ],
+    "banners": [
+      {
+        "label": "Scope the developer role",
+        "title": "Name one clear first task for your next developer",
+        "text": "Start with the codebase, tools, and review owner for that task. Your team keeps architecture, access, and release approval.",
+        "url": "/contact-us",
+        "cta": "Plan the developer role"
+      },
+      {
+        "label": "Before candidate matching",
+        "title": "Compare finalists on the same small task",
+        "text": "For each finalist, share the task, the review owner, and the finish line. Keep architecture, production access, and release approval with your team.",
+        "url": "/contact-us",
+        "cta": "Review my hiring plan"
+      },
+      {
+        "label": "Ready to start small?",
+        "title": "Turn your first developer task into a clear brief",
+        "text": "Bring one real task, the tools involved, and the review owner. We will help you define a clear programming scope before you hire.",
+        "url": "/contact-us",
+        "cta": "Discuss your developer hiring plan"
       }
     ],
     "briefHeading": "Put the hiring plan in writing.",

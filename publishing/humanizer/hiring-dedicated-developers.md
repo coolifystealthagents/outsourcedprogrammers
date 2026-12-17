@@ -92,6 +92,8 @@ Use the same questions for each coder. Score each answer from one to five. Write
 
 These questions show how a coder thinks and works with others. The answer matters more than a fast reply. A coder who says, "I check the logs first," shows a good habit.
 
+Download the [sample interview questions for developers](/downloads/sample-interview-questions-for-developers.csv). Print one copy for each coder and write your notes beside each answer.
+
 - Tell me about a bug you fixed. How did you find the cause?
 - How do you decide when code needs a test? Give one real case.
 - What do you check first in a pull request?
