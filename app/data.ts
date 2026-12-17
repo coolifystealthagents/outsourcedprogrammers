@@ -88,6 +88,14 @@ export const services = [
 
 export const blogPosts: ReadonlyArray<{ slug: string; title: string; excerpt: string; minutes: number; published?: string; image?: string }> = [
   {
+    slug: 'hiring-dedicated-developers',
+    title: 'Hiring dedicated developers',
+    excerpt: 'A practical guide to hiring dedicated developers, covering recruitment, evaluation, and team management.',
+    minutes: 9,
+    published: '2026-12-17',
+    image: '/thumbnails/december-17/outsourcedprogrammers-hiring-dedicated-developers.png',
+  },
+  {
     slug: 'outsourcing-in-software-development',
     title: 'Outsourcing in software development',
     excerpt: 'Explore critical aspects of software development outsourcing, focusing on scalability and fostering innovation.',
@@ -125,6 +133,194 @@ export type BlogDetail = {
 };
 
 export const blogDetails: Record<string, BlogDetail> = {
+  "hiring-dedicated-developers": {
+    "takeaways": [
+      "Dedicated developers work on your team's tasks for a set time.",
+      "You set their daily work, and the vendor handles pay and local rules.",
+      "A clear role, a small test task, and a written deal cut hiring risk.",
+      "Short weekly habits keep a remote team on track."
+    ],
+    "readinessRows": [
+      {
+        "area": "Role",
+        "ready": "One clear job with a first task",
+        "notReady": "A long wish list of skills"
+      },
+      {
+        "area": "Budget",
+        "ready": "A set monthly rate per seat",
+        "notReady": "A price picked at the end"
+      },
+      {
+        "area": "Time zone",
+        "ready": "Two to four shared work hours",
+        "notReady": "No plan for daily overlap"
+      },
+      {
+        "area": "Deal",
+        "ready": "Written terms for pay, notice, and code owner",
+        "notReady": "A chat note with no terms"
+      }
+    ],
+    "sections": [
+      {
+        "id": "what-are-dedicated-developers",
+        "title": "What Are Dedicated Developers?",
+        "paragraphs": [
+          "Dedicated developers are full-time coders who work on one firm's tasks. They join your team for a set time. They do not split their day between many clients.",
+          "Each coder owns a clear part of the work. A front-end coder builds the screens people see and use. A back-end coder builds the server and data behind them.",
+          "A small team may start with a tech lead and two coders. As the work grows, you can add a tester or a designer. This team plan is just an example.",
+          "Dedicated does not mean the person sits in your office. Most dedicated teams work from the vendor's office or from home. Their time and focus belong to your plan.",
+          "You set their daily tasks. The vendor pays them and handles local work rules.",
+          "This model sits between two other choices. Staff augmentation adds one or two experts for a short gap.",
+          "A fixed project hands the whole job to an agency for a set price. Dedicated teams stay in the middle, and you steer them week by week."
+        ]
+      },
+      {
+        "id": "advantages-of-hiring-dedicated-developers",
+        "title": "Advantages of Hiring Dedicated Developers",
+        "paragraphs": [
+          "Focus is a big gain. A coder who stays on your team learns your code, your users, and your habits. That deep context cuts rework and long briefings.",
+          "Room to grow or shrink is a second gain. You can add people or cut back as your plan shifts. Daily standups and shared chat keep you close to the work.",
+          "Cost is a common reason to pick this model. One vendor rate can cover pay, perks, taxes, and local rules. That makes the bill easy to plan.",
+          "The vendor shares the hiring risk. If a coder leaves, the vendor should send a new one. A good deal names a notice time and a swap time.",
+          "You still own the product. Your product owner sets the list, and your tech lead checks the work. The vendor runs people, tools, and local admin."
+        ]
+      },
+      {
+        "id": "step-by-step-hiring-process",
+        "title": "Step-by-Step Hiring Process",
+        "paragraphs": [
+          "Step 1: Name the role and the goal. Write down what the coder must ship in the first 90 days.",
+          "List the tools the work really uses. Then pick how many people you need.",
+          "Step 2: Set the budget and the shared hours. Pick a monthly rate per seat before you call vendors.",
+          "Name the hours that must overlap with your team. A small daily overlap helps questions move fast.",
+          "Step 3: Screen vendors and pick a short list. Ask each vendor how they find and test coders.",
+          "Ask for two or three profiles for your role. Check a past client who ran a like stack.",
+          "Step 4: Test the finalists yourself. Give each coder a small task from your real work.",
+          "Ask them to explain each choice. Then hold a short call with the people they would join.",
+          "Step 5: Sign a clear deal and start small. Write the rate, notice time, work hours, and code owner into the deal.",
+          "Set who signs off time and how the team shares news. Start week one with a small task and a merged fix.",
+          "When the service handoff needs a focused web team, look at the [Next.js development service](https://outsourcedprogrammers.com/services/nextjs-development) and compare it with your short list. Check the scope and the steps before you choose."
+        ]
+      },
+      {
+        "id": "evaluating-developer-skills-and-fit",
+        "title": "Evaluating Developer Skills and Fit",
+        "paragraphs": [
+          "Check skill with real work, not quiz tricks. Give each finalist one short task that fits your code. For example, ask them to add one route and one test.",
+          "Read the pull request as if they work for you now. Look at the notes, the edge cases, and how they take feedback.",
+          "Remote work runs on clear writing. Ask the coder to sum up a hard topic in plain words.",
+          "Good coders ask when a task is vague. They flag a risk early and do not hide a slip.",
+          "Check fit with your team, not where someone was born. Ask how they like to get feedback and what a good boss does.",
+          "Share your meeting rhythm and how you make calls. Then ask if that style works for them.",
+          "Check the claims in the vendor profile. Look at code samples or test scores when the coder shares them.",
+          "Confirm the time zone and shared hours on a live call. If you cannot check a claim, mark it as unverified."
+        ]
+      },
+      {
+        "id": "sample-interview-questions-for-developers",
+        "title": "Sample Interview Questions for Developers",
+        "paragraphs": [
+          "Use the same questions for each coder. Score each answer from one to five. Write down what the person said, not just how you felt.",
+          "These questions show how a coder thinks and works with others. The answer matters more than a fast reply. A coder who says, \"I check the logs first,\" shows a good habit."
+        ],
+        "bullets": [
+          "Tell me about a bug you fixed. How did you find the cause?",
+          "How do you decide when code needs a test? Give one real case.",
+          "What do you check first in a pull request?",
+          "Tell me about a time you disagreed with a plan.",
+          "How do you learn a code base you have never seen?",
+          "What do you cut when a deadline is tight?",
+          "How do you explain a tech choice to a boss?"
+        ]
+      },
+      {
+        "id": "managing-dedicated-developer-teams",
+        "title": "Managing Dedicated Developer Teams",
+        "paragraphs": [
+          "Good management starts with a steady week. Hold a short daily standup and a longer plan call each sprint.",
+          "Keep one shared board with clear tasks. Every task needs one owner, one goal, and one done rule.",
+          "Give feedback early. A small fix beats a long list of gripes at review time.",
+          "Praise good work in public and raise a problem in private. Write down the rules for reply time and meeting hours.",
+          "Share the why, not just the task. Invite the team to product talks.",
+          "Show them how real users use the work they ship. When people know the goal, they make smart trade-offs.",
+          "Track time and output the fair way. Review the sprint result, the code quality, and the team mood.",
+          "If a coder seems stuck, ask what blocks them first. Time zone gaps and word gaps can slow any team.",
+          "Set a simple review date. Meet each month to check scope, cost, and goals.",
+          "Meet each quarter to check the deal and the team shape. If a seat does not work, use the swap clause in your deal."
+        ]
+      }
+    ],
+    "roleBrief": [
+      {
+        "label": "First task",
+        "text": "One small task with a clear end and one reviewer."
+      },
+      {
+        "label": "Review rule",
+        "text": "Your team checks each change and signs off each release."
+      },
+      {
+        "label": "Shared hours",
+        "text": "At least two hours of daily overlap with your team."
+      },
+      {
+        "label": "Code owner",
+        "text": "A signed deal that names pay, notice, and code rights."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are dedicated developers?",
+        "answer": "They are coders who work only on your firm's tasks for a set time. They join your team while a vendor handles pay and local rules."
+      },
+      {
+        "question": "How do I start hiring dedicated developers?",
+        "answer": "Name one clear role and set a budget first. Then screen vendors, test a few coders, and sign a written deal."
+      },
+      {
+        "question": "What should I look for in a coder?",
+        "answer": "Look for real work on a small task. Check how they write, ask questions, and take feedback."
+      },
+      {
+        "question": "How do I manage a remote team?",
+        "answer": "Use a short daily standup and one shared board. Give feedback early and share the goal behind each task."
+      },
+      {
+        "question": "Is a dedicated team cheaper than local hires?",
+        "answer": "It can cost less than hiring every role on your own. But compare the full scope and value, not just the rate."
+      },
+      {
+        "question": "Can we start with one coder?",
+        "answer": "Yes. One coder on one small task is a safe first step. Grow the team only when the first task passes review."
+      }
+    ],
+    "sources": [
+      {
+        "name": "MDN: Learn web development",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn",
+        "note": "Covers web basics and starter tasks for new coders."
+      },
+      {
+        "name": "GitHub Docs: About pull requests",
+        "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests",
+        "note": "Explains how teams propose, review, and merge code changes."
+      },
+      {
+        "name": "Atlassian: What is a sprint?",
+        "url": "https://www.atlassian.com/agile/scrum/sprints",
+        "note": "Explains the short work cycles many teams use to plan tasks."
+      },
+      {
+        "name": "Outsourced Programmers: Next.js development service",
+        "url": "https://outsourcedprogrammers.com/services/nextjs-development",
+        "note": "Describes a focused handoff for web teams."
+      }
+    ],
+    "briefHeading": "Put the hiring plan in writing.",
+    "faqHeading": "FAQ: Common questions about hiring dedicated developers",
+    "heroImage": "/thumbnails/december-17/outsourcedprogrammers-hiring-dedicated-developers.png"},
   "outsourcing-in-software-development": {
     "takeaways": [
       "Outsourcing means paying an outside team or person to do part of your software work.",

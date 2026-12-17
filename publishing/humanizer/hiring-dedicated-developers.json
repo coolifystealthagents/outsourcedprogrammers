@@ -1,0 +1,37 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/hiring-dedicated-developers.before.md",
+  "before_sha256": "914586e548203dac66a1880097758aab6329e0ee9fd93c6d3cddb33c98895531",
+  "audit_path": "publishing/humanizer/hiring-dedicated-developers.audit.md",
+  "final_sha256": "0a224343d4d9f54ea18d3e5def5842856676a12d7d21a81361cff54f825a4cf4",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Hiring dedicated developers",
+    "The practical answer",
+    "Is the handoff ready?",
+    "What Are Dedicated Developers?",
+    "Advantages of Hiring Dedicated Developers",
+    "Step-by-Step Hiring Process",
+    "Evaluating Developer Skills and Fit",
+    "Sample Interview Questions for Developers",
+    "Managing Dedicated Developer Teams",
+    "Put the hiring plan in writing.",
+    "Frequently asked questions",
+    "FAQ: Common questions about hiring dedicated developers",
+    "What are dedicated developers?",
+    "How do I start hiring dedicated developers?",
+    "What should I look for in a coder?",
+    "How do I manage a remote team?",
+    "Is a dedicated team cheaper than local hires?",
+    "Can we start with one coder?",
+    "Sources"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
