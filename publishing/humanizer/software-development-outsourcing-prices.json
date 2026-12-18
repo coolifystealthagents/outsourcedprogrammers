@@ -1,0 +1,37 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/software-development-outsourcing-prices.before.md",
+  "before_sha256": "66956d263283b9349ede9fb86e1771152b8bb32431d25b7356f91b990728ebc1",
+  "audit_path": "publishing/humanizer/software-development-outsourcing-prices.audit.md",
+  "final_sha256": "7732539c2da68727eec0dae0389d276ed0f3ea1b6b21e410f57d71c83a92062a",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Software development outsourcing prices",
+    "The practical answer",
+    "Is the handoff ready?",
+    "Factors Influencing Software Development Costs",
+    "Common Pricing Models in Outsourcing",
+    "Regional Cost Variations",
+    "Regional average hourly rates for developers",
+    "How to Budget for Outsourced Projects",
+    "Tips to Optimize Outsourcing Expenses",
+    "Put the pricing plan in writing.",
+    "Frequently asked questions",
+    "FAQ: Common questions about software development outsourcing prices",
+    "What changes software development outsourcing prices?",
+    "What is a fixed-price deal?",
+    "When should I use an hourly deal?",
+    "Are lower regional rates always cheaper?",
+    "How much should I hold for changes?",
+    "What should a handoff include?",
+    "Sources"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
