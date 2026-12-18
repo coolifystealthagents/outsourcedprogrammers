@@ -126,7 +126,7 @@ export type BlogDetail = {
   briefHeading?: string;
   takeaways: readonly string[];
   readinessRows: readonly { area: string; ready: string; notReady: string }[];
-  sections: readonly { id: string; title: string; paragraphs: readonly string[]; bullets?: readonly string[]; table?: { headers: readonly string[]; rows: readonly (readonly string[])[] } }[];
+  sections: readonly { id: string; title: string; paragraphs: readonly string[]; bullets?: readonly string[]; table?: { headers: readonly string[]; rows: readonly (readonly string[])[]; caption?: string; afterParagraphs?: number } }[];
   roleBrief: readonly { label: string; text: string }[];
   faqs: readonly { question: string; answer: string }[];
   sources: readonly { name: string; url: string; note: string }[];
