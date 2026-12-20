@@ -1,0 +1,36 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/staff-augmentation.before.md",
+  "before_sha256": "91780b5623139e3959102a0835f3249c48c14ef6d5234ce80dcf16cb3cae6a40",
+  "audit_path": "publishing/humanizer/staff-augmentation.audit.md",
+  "final_sha256": "8e9885703db182dbe2e551555e3b0358787c6628de89e7f322d3f246f060ff6f",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Staff augmentation",
+    "The practical answer",
+    "Is the handoff ready?",
+    "What Is Staff Augmentation?",
+    "Benefits of Staff Augmentation for Tech Teams",
+    "How Staff Augmentation Works",
+    "When to Use Staff Augmentation",
+    "Managing Augmented Staff Effectively",
+    "Put the staffing plan in writing.",
+    "Frequently asked questions",
+    "FAQ: Differences between staff augmentation and outsourcing",
+    "What is the difference between staff augmentation and outsourcing?",
+    "Who sets the daily tasks?",
+    "Is staff augmentation the same as consulting?",
+    "What should a staff augmentation contract include?",
+    "How do you measure a successful engagement?",
+    "Can staff augmentation save money?",
+    "Sources"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
