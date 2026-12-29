@@ -1,0 +1,36 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/offshore-software-development-company.before.md",
+  "before_sha256": "cd4ccdcbc521b96bea07e234ba9c900316b23d03fc9f305789ddaa6864d0f994",
+  "audit_path": "publishing/humanizer/offshore-software-development-company.audit.md",
+  "final_sha256": "aed3c773167951c9bf3ebcdebca3794909e735d6b8e72a2a69550603646737c5",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "10 Best Offshore Software Development Companies in 2026",
+    "The practical answer",
+    "Is the handoff ready?",
+    "Defining Offshore Software Development",
+    "Criteria for Selecting Offshore Companies",
+    "Profiles of Top Offshore Companies",
+    "Benefits and Risks of Offshore Development",
+    "Best Practices for Offshore Collaboration",
+    "Put the team plan in writing.",
+    "Frequently asked questions",
+    "FAQ: Common questions about offshore software development companies",
+    "What is an offshore software development company?",
+    "How is offshore work billed?",
+    "Are the companies in this list ranked?",
+    "Can a small firm use an offshore team?",
+    "What is the biggest risk to avoid?",
+    "How do you keep quality high?",
+    "Sources"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
