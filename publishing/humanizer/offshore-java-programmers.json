@@ -1,0 +1,36 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/offshore-java-programmers.before.md",
+  "before_sha256": "8d863438b37977a30b135dd255573eb73d17a80448464f03190a9689424d6f9c",
+  "audit_path": "publishing/humanizer/offshore-java-programmers.audit.md",
+  "final_sha256": "bb8f6fd9358bc1d44973c721e7d27891a4edddc0ad7d848dc6d5918c90961203",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Steps to Hire an Offshore Software Development Team",
+    "The practical answer",
+    "Is the handoff ready?",
+    "Understanding Offshore Software Teams",
+    "Identifying Skill Requirements",
+    "Finding and Vetting Offshore Developers",
+    "Onboarding and Integration",
+    "Managing Offshore Teams Effectively",
+    "Put the team plan in writing.",
+    "Frequently asked questions",
+    "FAQ: Common challenges when hiring offshore developers and solutions",
+    "How do we handle time zone gaps?",
+    "What if the code quality is weak?",
+    "How do we keep our data safe?",
+    "What if the developer leaves?",
+    "How do we avoid hidden costs?",
+    "How do we keep the team on track?",
+    "Sources"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
